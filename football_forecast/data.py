@@ -34,6 +34,24 @@ def read_matches(path: Path) -> pd.DataFrame:
     return matches
 
 
+def validate_historical_matches(core: pd.DataFrame, history: pd.DataFrame) -> None:
+    """Check that the archived target table is a consistent subset of the history."""
+    if not core["match_id"].is_unique or not history["match_id"].is_unique:
+        raise ValueError("Historical match IDs must be unique")
+    core_by_id = core.set_index("match_id")
+    history_by_id = history.set_index("match_id")
+    if not core_by_id.index.isin(history_by_id.index).all():
+        raise ValueError("Historical core matches must be present in open matches")
+    common = core_by_id.columns.intersection(history_by_id.columns)
+    try:
+        pd.testing.assert_frame_equal(
+            core_by_id[common], history_by_id.loc[core_by_id.index, common],
+            check_dtype=False, check_exact=True,
+        )
+    except AssertionError as error:
+        raise ValueError("Core and open matches disagree on shared fields") from error
+
+
 def write_predictions(
     path: Path, fixtures: pd.DataFrame, predictions: pd.DataFrame
 ) -> None:

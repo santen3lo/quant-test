@@ -11,7 +11,7 @@ from time import perf_counter
 import numpy as np
 import pandas as pd
 
-from .data import TARGET_COLUMNS, historical_directory, read_matches
+from .data import TARGET_COLUMNS, historical_directory, read_matches, validate_historical_matches
 from .evaluation import score_predictions
 from .features import RESULT_DELAY, previous_match_features
 from .model import BASELINE_MODEL_PARAMS, fit_baseline, predict_baseline
@@ -23,6 +23,7 @@ def main() -> None:
     directory = historical_directory(Path("data"))
     core = read_matches(directory / "core_matches.parquet")
     history = read_matches(directory / "open_matches.parquet")
+    validate_historical_matches(core, history)
     targets = history.set_index("match_id")[list(TARGET_COLUMNS)]
     load_seconds = perf_counter() - started
     runs = []

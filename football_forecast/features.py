@@ -1,8 +1,5 @@
 import pandas as pd
 
-from .data import MATCH_COLUMNS, TARGET_COLUMNS
-
-
 # The match tables supply kickoff times but no result publication times.
 RESULT_DELAY = pd.Timedelta(hours=24)
 TEAM_STATS = ("goals_for", "goals_against", "corners_for", "corners_against")
@@ -14,51 +11,59 @@ def outcome_availability(
     return matches["kickoff_utc"] + result_delay
 
 
+def team_rows(matches: pd.DataFrame) -> pd.DataFrame:
+    """Represent each fixture from the perspective of each of its teams."""
+    metadata = matches.reindex(columns=["match_id", "kickoff_utc", "league_id"])
+    sides = []
+    for venue, opponent in (("home", "away"), ("away", "home")):
+        rows = metadata.assign(
+            team_id=matches[f"{venue}_team_id"],
+            opponent_id=matches[f"{opponent}_team_id"],
+            venue=venue,
+        )
+        for stat in TEAM_STATS:
+            metric, direction = stat.rsplit("_", 1)
+            side = venue if direction == "for" else opponent
+            column = f"{side}_{metric}_90"
+            rows[stat] = matches[column].astype(float) if column in matches else float("nan")
+        sides.append(rows)
+    return pd.concat(sides, ignore_index=True)
+
+
+def available_history(history: pd.DataFrame, result_delay: pd.Timedelta) -> pd.DataFrame:
+    if not history["match_id"].is_unique:
+        raise ValueError("History contains duplicate match IDs")
+    teams = team_rows(history)
+    teams["available_at"] = outcome_availability(teams, result_delay)
+    return teams.sort_values(["available_at", "match_id", "venue"], ignore_index=True)
+
+
+def lookup_history(
+    requests: pd.DataFrame, snapshots: pd.DataFrame,
+    keys: str | list[str], time: str = "kickoff_utc",
+) -> pd.DataFrame:
+    return pd.merge_asof(
+        requests.sort_values(time, kind="stable"), snapshots,
+        left_on=time, right_on="available_at", by=keys,
+        direction="backward", allow_exact_matches=False,
+    )
+
+
 def previous_match_features(
     fixtures: pd.DataFrame,
     history: pd.DataFrame,
     result_delay: pd.Timedelta = RESULT_DELAY,
 ) -> pd.DataFrame:
     """Look up each team's latest available result at each fixture's kickoff."""
-    if not history["match_id"].is_unique:
-        raise ValueError("History contains duplicate match IDs")
-    home_goals, away_goals, home_corners, away_corners = TARGET_COLUMNS
-    outcomes = history.reindex(columns=TARGET_COLUMNS).astype(float)
-    times = outcome_availability(history, result_delay)
-    home_history = pd.DataFrame({
-        "match_id": history["match_id"],
-        "team_id": history["home_team_id"],
-        "available_at": times,
-        "goals_for": outcomes[home_goals],
-        "goals_against": outcomes[away_goals],
-        "corners_for": outcomes[home_corners],
-        "corners_against": outcomes[away_corners],
-    })
-    away_history = pd.DataFrame({
-        "match_id": history["match_id"],
-        "team_id": history["away_team_id"],
-        "available_at": times,
-        "goals_for": outcomes[away_goals],
-        "goals_against": outcomes[home_goals],
-        "corners_for": outcomes[away_corners],
-        "corners_against": outcomes[home_corners],
-    })
-    team_history = (
-        pd.concat([home_history, away_history], ignore_index=True)
-        .sort_values(["available_at", "match_id"])
-        .drop(columns="match_id")
-    )
-
-    ordered_fixtures = fixtures.loc[:, list(MATCH_COLUMNS)].sort_values("kickoff_utc")
+    team_history = available_history(history, result_delay)[
+        ["team_id", "available_at", *TEAM_STATS]
+    ]
     features_by_side = []
     for side in ("home", "away"):
-        requests = ordered_fixtures[
+        requests = fixtures[
             ["match_id", "kickoff_utc", f"{side}_team_id"]
         ].rename(columns={f"{side}_team_id": "team_id"})
-        previous = pd.merge_asof(
-            requests, team_history, left_on="kickoff_utc", right_on="available_at",
-            by="team_id", direction="backward", allow_exact_matches=False,
-        )
+        previous = lookup_history(requests, team_history, "team_id")
         features_by_side.append(
             previous.set_index("match_id")[list(TEAM_STATS)].add_prefix(f"{side}_")
         )
