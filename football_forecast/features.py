@@ -8,19 +8,23 @@ RESULT_DELAY = pd.Timedelta(hours=24)
 TEAM_STATS = ("goals_for", "goals_against", "corners_for", "corners_against")
 
 
-def outcome_availability(matches: pd.DataFrame) -> pd.Series:
-    return matches["kickoff_utc"] + RESULT_DELAY
+def outcome_availability(
+    matches: pd.DataFrame, result_delay: pd.Timedelta = RESULT_DELAY
+) -> pd.Series:
+    return matches["kickoff_utc"] + result_delay
 
 
 def previous_match_features(
-    fixtures: pd.DataFrame, history: pd.DataFrame
+    fixtures: pd.DataFrame,
+    history: pd.DataFrame,
+    result_delay: pd.Timedelta = RESULT_DELAY,
 ) -> pd.DataFrame:
     """Look up each team's latest available result at each fixture's kickoff."""
     if not history["match_id"].is_unique:
         raise ValueError("History contains duplicate match IDs")
     home_goals, away_goals, home_corners, away_corners = TARGET_COLUMNS
     outcomes = history.reindex(columns=TARGET_COLUMNS).astype(float)
-    times = outcome_availability(history)
+    times = outcome_availability(history, result_delay)
     home_history = pd.DataFrame({
         "match_id": history["match_id"],
         "team_id": history["home_team_id"],

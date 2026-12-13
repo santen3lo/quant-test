@@ -4,6 +4,9 @@ from sklearn.linear_model import PoissonRegressor
 from .data import PREDICTION_COLUMNS, TARGET_COLUMNS
 
 
+BASELINE_MODEL_PARAMS = {"alpha": 1e-4, "max_iter": 300}
+
+
 def feature_columns(target: str) -> list[str]:
     stat = "goals" if "goals" in target else "corners"
     return [
@@ -24,7 +27,7 @@ def fit_baseline(
             raise ValueError(f"No training values for {target}")
         inputs = features.loc[observed, feature_columns(target)]
         fill = inputs.mean().fillna(0.0)
-        model = PoissonRegressor(alpha=1e-4, max_iter=300)
+        model = PoissonRegressor(**BASELINE_MODEL_PARAMS)
         model.fit(inputs.fillna(fill), targets.loc[observed, target])
         models[target] = (model, fill)
     return models

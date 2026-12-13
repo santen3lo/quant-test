@@ -1,0 +1,372 @@
+{
+  "model": "PoissonRegressor",
+  "model_params": {
+    "alpha": 0.0001,
+    "max_iter": 300
+  },
+  "features": "Goals and corners for and against from each team's latest available match",
+  "random_seed": null,
+  "platform": "Darwin arm64",
+  "python": "3.14.0",
+  "versions": {
+    "numpy": "2.4.3",
+    "pandas": "3.0.2",
+    "pyarrow": "26.0.1",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0"
+  },
+  "thread_env": {
+    "OMP_NUM_THREADS": "2",
+    "OPENBLAS_NUM_THREADS": "2",
+    "VECLIB_MAXIMUM_THREADS": "2"
+  },
+  "load_seconds": 0.262,
+  "historical_feature_seconds": {
+    "24": 0.149,
+    "48": 0.14
+  },
+  "total_seconds": 1.668,
+  "process_peak_rss_mib": 912.0,
+  "runs": [
+    {
+      "window": "spring_2025",
+      "start_inclusive": "2025-03-01T00:00:00+00:00",
+      "end_exclusive": "2025-06-01T00:00:00+00:00",
+      "delay_hours": 24,
+      "train_matches": 179621,
+      "train_observed_by_target": {
+        "home_goals_90": 179612,
+        "away_goals_90": 179612,
+        "home_corners_90": 99305,
+        "away_corners_90": 99305
+      },
+      "validation_matches": 11700,
+      "metrics": {
+        "home_goals": {
+          "matches": 11699,
+          "mae": 1.03274679327942,
+          "poisson_deviance": 1.25325083734892
+        },
+        "away_goals": {
+          "matches": 11699,
+          "mae": 0.911123267159828,
+          "poisson_deviance": 1.227848093802334
+        },
+        "home_corners": {
+          "matches": 11584,
+          "mae": 2.238288128838595,
+          "poisson_deviance": 1.634480846332875
+        },
+        "away_corners": {
+          "matches": 11584,
+          "mae": 2.077076370833595,
+          "poisson_deviance": 1.635647795124485
+        },
+        "total_goals": {
+          "matches": 11699,
+          "mae": 1.364811778140036,
+          "poisson_deviance": null
+        },
+        "total_corners": {
+          "matches": 11584,
+          "mae": 2.733236804657008,
+          "poisson_deviance": null
+        }
+      },
+      "seconds": 0.165
+    },
+    {
+      "window": "autumn_2025",
+      "start_inclusive": "2025-09-01T00:00:00+00:00",
+      "end_exclusive": "2025-12-01T00:00:00+00:00",
+      "delay_hours": 24,
+      "train_matches": 238935,
+      "train_observed_by_target": {
+        "home_goals_90": 238923,
+        "away_goals_90": 238923,
+        "home_corners_90": 139406,
+        "away_corners_90": 139406
+      },
+      "validation_matches": 11194,
+      "metrics": {
+        "home_goals": {
+          "matches": 11194,
+          "mae": 1.045201122035983,
+          "poisson_deviance": 1.256812036519958
+        },
+        "away_goals": {
+          "matches": 11194,
+          "mae": 0.950120743780455,
+          "poisson_deviance": 1.291249950367188
+        },
+        "home_corners": {
+          "matches": 11088,
+          "mae": 2.243316679315784,
+          "poisson_deviance": 1.660707083496405
+        },
+        "away_corners": {
+          "matches": 11088,
+          "mae": 2.068870423895916,
+          "poisson_deviance": 1.653493783367941
+        },
+        "total_goals": {
+          "matches": 11194,
+          "mae": 1.37285269694602,
+          "poisson_deviance": null
+        },
+        "total_corners": {
+          "matches": 11088,
+          "mae": 2.707577351892899,
+          "poisson_deviance": null
+        }
+      },
+      "seconds": 0.197
+    },
+    {
+      "window": "december_2025",
+      "start_inclusive": "2025-12-01T00:00:00+00:00",
+      "end_exclusive": "2026-01-01T00:00:00+00:00",
+      "delay_hours": 24,
+      "train_matches": 276160,
+      "train_observed_by_target": {
+        "home_goals_90": 276147,
+        "away_goals_90": 276147,
+        "home_corners_90": 162977,
+        "away_corners_90": 162977
+      },
+      "validation_matches": 2211,
+      "metrics": {
+        "home_goals": {
+          "matches": 2211,
+          "mae": 1.031351236148611,
+          "poisson_deviance": 1.26816345549375
+        },
+        "away_goals": {
+          "matches": 2211,
+          "mae": 0.942812285445506,
+          "poisson_deviance": 1.264986810494529
+        },
+        "home_corners": {
+          "matches": 2171,
+          "mae": 2.227583614531075,
+          "poisson_deviance": 1.626842679646707
+        },
+        "away_corners": {
+          "matches": 2171,
+          "mae": 2.067694371408593,
+          "poisson_deviance": 1.649380602945507
+        },
+        "total_goals": {
+          "matches": 2211,
+          "mae": 1.346098799786439,
+          "poisson_deviance": null
+        },
+        "total_corners": {
+          "matches": 2171,
+          "mae": 2.668465081139972,
+          "poisson_deviance": null
+        }
+      },
+      "seconds": 0.199
+    },
+    {
+      "window": "holdout_2026",
+      "start_inclusive": "2026-01-01T00:00:00+00:00",
+      "end_exclusive": "2026-03-01T00:00:00+00:00",
+      "delay_hours": 24,
+      "train_matches": 283942,
+      "train_observed_by_target": {
+        "home_goals_90": 283929,
+        "away_goals_90": 283929,
+        "home_corners_90": 167655,
+        "away_corners_90": 167655
+      },
+      "validation_matches": 6036,
+      "status": "reserved holdout"
+    },
+    {
+      "window": "spring_2026",
+      "start_inclusive": "2026-03-01T00:00:00+00:00",
+      "end_exclusive": "2026-06-01T00:00:00+00:00",
+      "delay_hours": 24,
+      "train_matches": 303245,
+      "train_observed_by_target": {
+        "home_goals_90": 303230,
+        "away_goals_90": 303230,
+        "home_corners_90": 179921,
+        "away_corners_90": 179921
+      },
+      "status": "spring data required"
+    },
+    {
+      "window": "spring_2025",
+      "start_inclusive": "2025-03-01T00:00:00+00:00",
+      "end_exclusive": "2025-06-01T00:00:00+00:00",
+      "delay_hours": 48,
+      "train_matches": 179482,
+      "train_observed_by_target": {
+        "home_goals_90": 179473,
+        "away_goals_90": 179473,
+        "home_corners_90": 99213,
+        "away_corners_90": 99213
+      },
+      "validation_matches": 11700,
+      "metrics": {
+        "home_goals": {
+          "matches": 11699,
+          "mae": 1.03271439516633,
+          "poisson_deviance": 1.253003910604455
+        },
+        "away_goals": {
+          "matches": 11699,
+          "mae": 0.91114319788292,
+          "poisson_deviance": 1.227715856455231
+        },
+        "home_corners": {
+          "matches": 11584,
+          "mae": 2.238310603438756,
+          "poisson_deviance": 1.634505455415631
+        },
+        "away_corners": {
+          "matches": 11584,
+          "mae": 2.076915223836,
+          "poisson_deviance": 1.635594829148292
+        },
+        "total_goals": {
+          "matches": 11699,
+          "mae": 1.364719353792987,
+          "poisson_deviance": null
+        },
+        "total_corners": {
+          "matches": 11584,
+          "mae": 2.733160320089196,
+          "poisson_deviance": null
+        }
+      },
+      "seconds": 0.157
+    },
+    {
+      "window": "autumn_2025",
+      "start_inclusive": "2025-09-01T00:00:00+00:00",
+      "end_exclusive": "2025-12-01T00:00:00+00:00",
+      "delay_hours": 48,
+      "train_matches": 237767,
+      "train_observed_by_target": {
+        "home_goals_90": 237755,
+        "away_goals_90": 237755,
+        "home_corners_90": 138678,
+        "away_corners_90": 138678
+      },
+      "validation_matches": 11194,
+      "metrics": {
+        "home_goals": {
+          "matches": 11194,
+          "mae": 1.04521962792834,
+          "poisson_deviance": 1.256868604977155
+        },
+        "away_goals": {
+          "matches": 11194,
+          "mae": 0.950094200265053,
+          "poisson_deviance": 1.291167099074338
+        },
+        "home_corners": {
+          "matches": 11088,
+          "mae": 2.243295989593919,
+          "poisson_deviance": 1.660695074771273
+        },
+        "away_corners": {
+          "matches": 11088,
+          "mae": 2.068878312275853,
+          "poisson_deviance": 1.653737326089038
+        },
+        "total_goals": {
+          "matches": 11194,
+          "mae": 1.372718348215372,
+          "poisson_deviance": null
+        },
+        "total_corners": {
+          "matches": 11088,
+          "mae": 2.707352359117427,
+          "poisson_deviance": null
+        }
+      },
+      "seconds": 0.178
+    },
+    {
+      "window": "december_2025",
+      "start_inclusive": "2025-12-01T00:00:00+00:00",
+      "end_exclusive": "2026-01-01T00:00:00+00:00",
+      "delay_hours": 48,
+      "train_matches": 275312,
+      "train_observed_by_target": {
+        "home_goals_90": 275299,
+        "away_goals_90": 275299,
+        "home_corners_90": 162482,
+        "away_corners_90": 162482
+      },
+      "validation_matches": 2211,
+      "metrics": {
+        "home_goals": {
+          "matches": 2211,
+          "mae": 1.031202643563809,
+          "poisson_deviance": 1.268280827670937
+        },
+        "away_goals": {
+          "matches": 2211,
+          "mae": 0.943196614066579,
+          "poisson_deviance": 1.265398805998783
+        },
+        "home_corners": {
+          "matches": 2171,
+          "mae": 2.227545823930905,
+          "poisson_deviance": 1.627040444298274
+        },
+        "away_corners": {
+          "matches": 2171,
+          "mae": 2.067879651590133,
+          "poisson_deviance": 1.649675240783021
+        },
+        "total_goals": {
+          "matches": 2211,
+          "mae": 1.346139482964578,
+          "poisson_deviance": null
+        },
+        "total_corners": {
+          "matches": 2171,
+          "mae": 2.668388883860436,
+          "poisson_deviance": null
+        }
+      },
+      "seconds": 0.182
+    },
+    {
+      "window": "holdout_2026",
+      "start_inclusive": "2026-01-01T00:00:00+00:00",
+      "end_exclusive": "2026-03-01T00:00:00+00:00",
+      "delay_hours": 48,
+      "train_matches": 283828,
+      "train_observed_by_target": {
+        "home_goals_90": 283815,
+        "away_goals_90": 283815,
+        "home_corners_90": 167569,
+        "away_corners_90": 167569
+      },
+      "validation_matches": 6036,
+      "status": "reserved holdout"
+    },
+    {
+      "window": "spring_2026",
+      "start_inclusive": "2026-03-01T00:00:00+00:00",
+      "end_exclusive": "2026-06-01T00:00:00+00:00",
+      "delay_hours": 48,
+      "train_matches": 302977,
+      "train_observed_by_target": {
+        "home_goals_90": 302962,
+        "away_goals_90": 302962,
+        "home_corners_90": 179709,
+        "away_corners_90": 179709
+      },
+      "status": "spring data required"
+    }
+  ]
+}
