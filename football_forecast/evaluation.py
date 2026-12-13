@@ -38,3 +38,39 @@ def score_predictions(fixtures: pd.DataFrame, predictions: pd.DataFrame) -> pd.D
             "mae": mean_absolute_error(actual, predicted) if len(actual) else float("nan"),
         }
     return pd.DataFrame.from_dict(scores, orient="index")
+
+
+def forecast_diagnostics(
+    fixtures: pd.DataFrame, predictions: pd.DataFrame, features: pd.DataFrame
+) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """Summarize calibration and absolute errors by competition and available history."""
+    fixtures = fixtures.set_index("match_id")
+    predictions = predictions.loc[fixtures.index]
+    features = features.loc[fixtures.index]
+    means = {}
+    groups = []
+    for target, output in zip(TARGET_COLUMNS, PREDICTION_COLUMNS):
+        actual = fixtures[target]
+        prediction = predictions[output]
+        observed = actual.notna()
+        means[output] = {
+            "matches": int(observed.sum()),
+            "actual_mean": actual[observed].mean(),
+            "prediction_mean": prediction[observed].mean(),
+        }
+        errors = (actual - prediction).abs()
+        breakdowns = {"competition": fixtures["league_type"].fillna("unknown")}
+        side, stat = output.split("_")
+        opponent = "away" if side == "home" else "home"
+        columns = [f"{side}_{stat}_for_n_15", f"{opponent}_{stat}_against_n_15"]
+        if set(columns).issubset(features.columns):
+            counts = features[columns].min(axis=1)
+            breakdowns["observed_history"] = pd.cut(
+                counts, bins=[-1, 0, 4, 14, 15], labels=["0", "1-4", "5-14", "15"]
+            )
+        for dimension, labels in breakdowns.items():
+            summary = errors.groupby(labels, observed=True).agg(matches="count", mae="mean")
+            groups.append(summary.reset_index(drop=False, names="group").assign(
+                target=output, dimension=dimension
+            ))
+    return pd.DataFrame.from_dict(means, orient="index"), pd.concat(groups, ignore_index=True)

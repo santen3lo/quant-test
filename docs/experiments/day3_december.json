@@ -1,0 +1,336 @@
+{
+  "poisson": {
+    "seconds_export_included": 9.208,
+    "rows": 2211,
+    "metrics": {
+      "home_goals": {
+        "matches": 2211,
+        "mae": 0.9595503105,
+        "poisson_deviance": 1.1751770221
+      },
+      "away_goals": {
+        "matches": 2211,
+        "mae": 0.869442431,
+        "poisson_deviance": 1.1459373302
+      },
+      "home_corners": {
+        "matches": 2171,
+        "mae": 2.1312775665,
+        "poisson_deviance": 1.500483415
+      },
+      "away_corners": {
+        "matches": 2171,
+        "mae": 1.9657475213,
+        "poisson_deviance": 1.5088789652
+      },
+      "total_goals": {
+        "matches": 2211,
+        "mae": 1.3089965686,
+        "poisson_deviance": null
+      },
+      "total_corners": {
+        "matches": 2171,
+        "mae": 2.6314304006,
+        "poisson_deviance": null
+      }
+    },
+    "means": {
+      "home_goals": {
+        "matches": 2211,
+        "actual_mean": 1.434192673,
+        "prediction_mean": 1.4738385508
+      },
+      "away_goals": {
+        "matches": 2211,
+        "actual_mean": 1.2523744912,
+        "prediction_mean": 1.2238243051
+      },
+      "home_corners": {
+        "matches": 2171,
+        "actual_mean": 4.9263012437,
+        "prediction_mean": 5.0013928906
+      },
+      "away_corners": {
+        "matches": 2171,
+        "actual_mean": 4.2832795947,
+        "prediction_mean": 4.3383490169
+      }
+    },
+    "errors_by_group": [
+      {
+        "group": "continental_club",
+        "matches": 78,
+        "mae": 0.9437763423,
+        "target": "home_goals",
+        "dimension": "competition"
+      },
+      {
+        "group": "cup",
+        "matches": 192,
+        "mae": 0.9613839523,
+        "target": "home_goals",
+        "dimension": "competition"
+      },
+      {
+        "group": "friendly",
+        "matches": 13,
+        "mae": 1.0367696351,
+        "target": "home_goals",
+        "dimension": "competition"
+      },
+      {
+        "group": "league",
+        "matches": 1860,
+        "mae": 0.9634935404,
+        "target": "home_goals",
+        "dimension": "competition"
+      },
+      {
+        "group": "national_teams",
+        "matches": 68,
+        "mae": 0.8498451838,
+        "target": "home_goals",
+        "dimension": "competition"
+      },
+      {
+        "group": "1-4",
+        "matches": 2,
+        "mae": 0.6748604668,
+        "target": "home_goals",
+        "dimension": "observed_history"
+      },
+      {
+        "group": "5-14",
+        "matches": 29,
+        "mae": 0.7891474449,
+        "target": "home_goals",
+        "dimension": "observed_history"
+      },
+      {
+        "group": "15",
+        "matches": 2180,
+        "mae": 0.962078321,
+        "target": "home_goals",
+        "dimension": "observed_history"
+      },
+      {
+        "group": "continental_club",
+        "matches": 78,
+        "mae": 0.9490446309,
+        "target": "away_goals",
+        "dimension": "competition"
+      },
+      {
+        "group": "cup",
+        "matches": 192,
+        "mae": 0.9248586036,
+        "target": "away_goals",
+        "dimension": "competition"
+      },
+      {
+        "group": "friendly",
+        "matches": 13,
+        "mae": 1.0780351354,
+        "target": "away_goals",
+        "dimension": "competition"
+      },
+      {
+        "group": "league",
+        "matches": 1860,
+        "mae": 0.8628350792,
+        "target": "away_goals",
+        "dimension": "competition"
+      },
+      {
+        "group": "national_teams",
+        "matches": 68,
+        "mae": 0.7625173199,
+        "target": "away_goals",
+        "dimension": "competition"
+      },
+      {
+        "group": "1-4",
+        "matches": 2,
+        "mae": 1.0084069613,
+        "target": "away_goals",
+        "dimension": "observed_history"
+      },
+      {
+        "group": "5-14",
+        "matches": 29,
+        "mae": 0.9152019386,
+        "target": "away_goals",
+        "dimension": "observed_history"
+      },
+      {
+        "group": "15",
+        "matches": 2180,
+        "mae": 0.8687062132,
+        "target": "away_goals",
+        "dimension": "observed_history"
+      },
+      {
+        "group": "continental_club",
+        "matches": 78,
+        "mae": 2.3563406219,
+        "target": "home_corners",
+        "dimension": "competition"
+      },
+      {
+        "group": "cup",
+        "matches": 163,
+        "mae": 2.0123926551,
+        "target": "home_corners",
+        "dimension": "competition"
+      },
+      {
+        "group": "friendly",
+        "matches": 13,
+        "mae": 3.1041686855,
+        "target": "home_corners",
+        "dimension": "competition"
+      },
+      {
+        "group": "league",
+        "matches": 1853,
+        "mae": 2.131558623,
+        "target": "home_corners",
+        "dimension": "competition"
+      },
+      {
+        "group": "national_teams",
+        "matches": 64,
+        "mae": 1.9540110049,
+        "target": "home_corners",
+        "dimension": "competition"
+      },
+      {
+        "group": "0",
+        "matches": 5,
+        "mae": 1.35100757,
+        "target": "home_corners",
+        "dimension": "observed_history"
+      },
+      {
+        "group": "1-4",
+        "matches": 61,
+        "mae": 1.788158925,
+        "target": "home_corners",
+        "dimension": "observed_history"
+      },
+      {
+        "group": "5-14",
+        "matches": 1584,
+        "mae": 2.154442195,
+        "target": "home_corners",
+        "dimension": "observed_history"
+      },
+      {
+        "group": "15",
+        "matches": 521,
+        "mae": 2.1085113776,
+        "target": "home_corners",
+        "dimension": "observed_history"
+      },
+      {
+        "group": "continental_club",
+        "matches": 78,
+        "mae": 1.5198313827,
+        "target": "away_corners",
+        "dimension": "competition"
+      },
+      {
+        "group": "cup",
+        "matches": 163,
+        "mae": 2.1922208572,
+        "target": "away_corners",
+        "dimension": "competition"
+      },
+      {
+        "group": "friendly",
+        "matches": 13,
+        "mae": 1.1409916174,
+        "target": "away_corners",
+        "dimension": "competition"
+      },
+      {
+        "group": "league",
+        "matches": 1853,
+        "mae": 1.9746415542,
+        "target": "away_corners",
+        "dimension": "competition"
+      },
+      {
+        "group": "national_teams",
+        "matches": 64,
+        "mae": 1.8424270349,
+        "target": "away_corners",
+        "dimension": "competition"
+      },
+      {
+        "group": "0",
+        "matches": 5,
+        "mae": 2.8016329265,
+        "target": "away_corners",
+        "dimension": "observed_history"
+      },
+      {
+        "group": "1-4",
+        "matches": 61,
+        "mae": 1.7977107627,
+        "target": "away_corners",
+        "dimension": "observed_history"
+      },
+      {
+        "group": "5-14",
+        "matches": 1584,
+        "mae": 1.9612919038,
+        "target": "away_corners",
+        "dimension": "observed_history"
+      },
+      {
+        "group": "15",
+        "matches": 521,
+        "mae": 1.9909462036,
+        "target": "away_corners",
+        "dimension": "observed_history"
+      }
+    ]
+  },
+  "baseline": {
+    "seconds_export_included": 0.464,
+    "rows": 2211,
+    "metrics": {
+      "home_goals": {
+        "matches": 2211,
+        "mae": 1.0313512361,
+        "poisson_deviance": 1.2681634555
+      },
+      "away_goals": {
+        "matches": 2211,
+        "mae": 0.9428122854,
+        "poisson_deviance": 1.2649868105
+      },
+      "home_corners": {
+        "matches": 2171,
+        "mae": 2.2275836145,
+        "poisson_deviance": 1.6268426796
+      },
+      "away_corners": {
+        "matches": 2171,
+        "mae": 2.0676943714,
+        "poisson_deviance": 1.6493806029
+      },
+      "total_goals": {
+        "matches": 2211,
+        "mae": 1.3460987998,
+        "poisson_deviance": null
+      },
+      "total_corners": {
+        "matches": 2171,
+        "mae": 2.6684650811,
+        "poisson_deviance": null
+      }
+    }
+  }
+}
