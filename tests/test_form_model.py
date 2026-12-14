@@ -38,3 +38,14 @@ class FormModelTests(unittest.TestCase):
         predicted = predict_form(models, inputs)["home_goals"]
         np.testing.assert_allclose(predicted, np.exp(raw))
         self.assertTrue(predicted.gt(0).all())
+
+    def test_catboost_uses_the_last_available_window_when_history_has_a_gap(self):
+        gap_cutoff = self.matches["kickoff_utc"].max() + pd.Timedelta(days=60)
+        with patch.dict(CATBOOST_PARAMS, {"iterations": 4, "thread_count": 1}):
+            models = fit_form_models(
+                self.features, self.matches, gap_cutoff,
+                family="catboost", target_columns=TARGET_COLUMNS[2:],
+            )
+        self.assertEqual(list(predict_form(models, self.features.tail())), [
+            "home_corners", "away_corners"
+        ])

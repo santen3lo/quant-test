@@ -1,0 +1,31 @@
+{
+  "family": "selected",
+  "goals": {
+    "poisson_core_weight": 1.0
+  },
+  "corners": {
+    "poisson_core_weight": 0.5,
+    "catboost_open_weight": 0.5
+  },
+  "form_windows": [
+    5,
+    15
+  ],
+  "prior_weight": 5.0,
+  "include_venue": false,
+  "result_delay_hours": 24,
+  "poisson": {
+    "alpha": 0.01,
+    "max_iter": 300
+  },
+  "catboost": {
+    "loss_function": "Poisson",
+    "depth": 4,
+    "learning_rate": 0.08,
+    "iterations": 250,
+    "random_seed": 42,
+    "thread_count": 4,
+    "verbose": false,
+    "allow_writing_files": false
+  }
+}

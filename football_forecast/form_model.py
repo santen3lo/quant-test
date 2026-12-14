@@ -49,6 +49,7 @@ def fit_form_models(
     cutoff: pd.Timestamp,
     *,
     family: str = "poisson",
+    target_columns: tuple[str, ...] = TARGET_COLUMNS,
 ) -> dict[str, TargetModel]:
     """Fit on available labels, selecting CatBoost iterations inside the training window."""
     if family not in {"poisson", "catboost"}:
@@ -61,7 +62,7 @@ def fit_form_models(
     inner_validation = matches["kickoff_utc"].ge(inner_cutoff)
 
     models = {}
-    for target in TARGET_COLUMNS:
+    for target in target_columns:
         observed = eligible & matches[target].notna()
         if not observed.any():
             raise ValueError(f"No training values for {target}")
@@ -81,6 +82,12 @@ def fit_form_models(
 
         train = observed & inner_train
         tune = observed & inner_validation
+        if not tune.any():
+            # A gap before the cutoff can leave the standard validation window empty.
+            last_available = available_at.loc[observed].max()
+            fallback_cutoff = last_available - pd.Timedelta(days=INNER_VALIDATION_DAYS)
+            train = observed & available_at.lt(fallback_cutoff)
+            tune = observed & matches["kickoff_utc"].ge(fallback_cutoff)
         if not train.any() or not tune.any():
             raise ValueError(f"Insufficient chronological data to select iterations for {target}")
         probe = CatBoostRegressor(**CATBOOST_PARAMS)
@@ -99,10 +106,11 @@ def fit_form_models(
 def predict_form(
     models: dict[str, TargetModel], features: pd.DataFrame
 ) -> pd.DataFrame:
+    columns = {target: output for target, output in zip(TARGET_COLUMNS, PREDICTION_COLUMNS) if target in models}
     if features.empty:
-        return pd.DataFrame(index=features.index, columns=PREDICTION_COLUMNS, dtype=float)
+        return pd.DataFrame(index=features.index, columns=list(columns.values()), dtype=float)
     predictions = {
         output: models[target].predict(features).clip(min=1e-8)
-        for target, output in zip(TARGET_COLUMNS, PREDICTION_COLUMNS)
+        for target, output in columns.items()
     }
     return pd.DataFrame(predictions, index=features.index)

@@ -74,3 +74,15 @@ def forecast_diagnostics(
                 target=output, dimension=dimension
             ))
     return pd.DataFrame.from_dict(means, orient="index"), pd.concat(groups, ignore_index=True)
+
+
+def relative_metric_changes(reference: dict, candidate: dict) -> dict:
+    """Relative percentage change on the same fixtures, for errors with nonzero references."""
+    return {
+        target: {
+            metric: 100 * (value / reference[target][metric] - 1)
+            for metric, value in values.items()
+            if metric != "matches" and value is not None and reference[target][metric]
+        }
+        for target, values in candidate.items()
+    }

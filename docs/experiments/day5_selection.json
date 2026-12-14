@@ -1,0 +1,3316 @@
+{
+  "spring_2025": {
+    "fit_predict_seconds": {
+      "form": 0.762,
+      "catboost": 20.052,
+      "shots": 1.152,
+      "xg": 0.93
+    },
+    "metrics": {
+      "form": {
+        "home_goals": {
+          "matches": 11699,
+          "mae": 0.966213476737,
+          "poisson_deviance": 1.164955294513
+        },
+        "away_goals": {
+          "matches": 11699,
+          "mae": 0.847723678065,
+          "poisson_deviance": 1.147354327451
+        },
+        "home_corners": {
+          "matches": 11584,
+          "mae": 2.150469033177,
+          "poisson_deviance": 1.5129364531
+        },
+        "away_corners": {
+          "matches": 11584,
+          "mae": 1.988133860986,
+          "poisson_deviance": 1.51601042736
+        },
+        "total_goals": {
+          "matches": 11699,
+          "mae": 1.323378518681,
+          "poisson_deviance": null
+        },
+        "total_corners": {
+          "matches": 11584,
+          "mae": 2.677888668006,
+          "poisson_deviance": null
+        }
+      },
+      "catboost": {
+        "home_goals": {
+          "matches": 11699,
+          "mae": 0.966509230633,
+          "poisson_deviance": 1.166206532124
+        },
+        "away_goals": {
+          "matches": 11699,
+          "mae": 0.849169931544,
+          "poisson_deviance": 1.14857193019
+        },
+        "home_corners": {
+          "matches": 11584,
+          "mae": 2.150597373591,
+          "poisson_deviance": 1.512294703371
+        },
+        "away_corners": {
+          "matches": 11584,
+          "mae": 1.987371494281,
+          "poisson_deviance": 1.517693836588
+        },
+        "total_goals": {
+          "matches": 11699,
+          "mae": 1.322350096882,
+          "poisson_deviance": null
+        },
+        "total_corners": {
+          "matches": 11584,
+          "mae": 2.675806228922,
+          "poisson_deviance": null
+        }
+      },
+      "shots": {
+        "home_goals": {
+          "matches": 11699,
+          "mae": 0.965159042284,
+          "poisson_deviance": 1.160060082065
+        },
+        "away_goals": {
+          "matches": 11699,
+          "mae": 0.849549914034,
+          "poisson_deviance": 1.148340984766
+        },
+        "home_corners": {
+          "matches": 11584,
+          "mae": 2.150410936792,
+          "poisson_deviance": 1.528588375895
+        },
+        "away_corners": {
+          "matches": 11584,
+          "mae": 1.982827695744,
+          "poisson_deviance": 1.516967152682
+        },
+        "total_goals": {
+          "matches": 11699,
+          "mae": 1.3229344546,
+          "poisson_deviance": null
+        },
+        "total_corners": {
+          "matches": 11584,
+          "mae": 2.69056181445,
+          "poisson_deviance": null
+        }
+      },
+      "xg": {
+        "home_goals": {
+          "matches": 11699,
+          "mae": 0.96496066813,
+          "poisson_deviance": 1.162619691556
+        },
+        "away_goals": {
+          "matches": 11699,
+          "mae": 0.848586661017,
+          "poisson_deviance": 1.14880187075
+        },
+        "home_corners": {
+          "matches": 11584,
+          "mae": 2.151264159814,
+          "poisson_deviance": 1.511686520178
+        },
+        "away_corners": {
+          "matches": 11584,
+          "mae": 1.986600060956,
+          "poisson_deviance": 1.514004546938
+        },
+        "total_goals": {
+          "matches": 11699,
+          "mae": 1.323387173829,
+          "poisson_deviance": null
+        },
+        "total_corners": {
+          "matches": 11584,
+          "mae": 2.680096482347,
+          "poisson_deviance": null
+        }
+      },
+      "blend": {
+        "home_goals": {
+          "matches": 11699,
+          "mae": 0.965926583692,
+          "poisson_deviance": 1.164286090402
+        },
+        "away_goals": {
+          "matches": 11699,
+          "mae": 0.847811721747,
+          "poisson_deviance": 1.146564309903
+        },
+        "home_corners": {
+          "matches": 11584,
+          "mae": 2.149122116991,
+          "poisson_deviance": 1.510812608377
+        },
+        "away_corners": {
+          "matches": 11584,
+          "mae": 1.986795070965,
+          "poisson_deviance": 1.51534297595
+        },
+        "total_goals": {
+          "matches": 11699,
+          "mae": 1.322116819537,
+          "poisson_deviance": null
+        },
+        "total_corners": {
+          "matches": 11584,
+          "mae": 2.675338071627,
+          "poisson_deviance": null
+        }
+      },
+      "baseline": {
+        "home_goals": {
+          "matches": 11699,
+          "mae": 1.032746793279,
+          "poisson_deviance": 1.253250837349
+        },
+        "away_goals": {
+          "matches": 11699,
+          "mae": 0.91112326716,
+          "poisson_deviance": 1.227848093802
+        },
+        "home_corners": {
+          "matches": 11584,
+          "mae": 2.238288128839,
+          "poisson_deviance": 1.634480846333
+        },
+        "away_corners": {
+          "matches": 11584,
+          "mae": 2.077076370834,
+          "poisson_deviance": 1.635647795124
+        },
+        "total_goals": {
+          "matches": 11699,
+          "mae": 1.36481177814,
+          "poisson_deviance": null
+        },
+        "total_corners": {
+          "matches": 11584,
+          "mae": 2.733236804657,
+          "poisson_deviance": null
+        }
+      }
+    },
+    "calibration": {
+      "actual": {
+        "home_goals": 1.4635438926403965,
+        "away_goals": 1.199418753739636,
+        "home_corners": 5.074326657458563,
+        "away_corners": 4.350569751381215
+      },
+      "form": {
+        "home_goals": 1.4581346865218514,
+        "away_goals": 1.1677501452634071,
+        "home_corners": 5.091300707596287,
+        "away_corners": 4.329826661021156
+      },
+      "catboost": {
+        "home_goals": 1.4682087298762474,
+        "away_goals": 1.1708783272921048,
+        "home_corners": 5.080350657706195,
+        "away_corners": 4.31511392540857
+      },
+      "shots": {
+        "home_goals": 1.4765170457135803,
+        "away_goals": 1.1734972811727717,
+        "home_corners": 4.959138607319623,
+        "away_corners": 4.276905317106111
+      },
+      "xg": {
+        "home_goals": 1.4569861481897504,
+        "away_goals": 1.1690543033702612,
+        "home_corners": 5.104938880225567,
+        "away_corners": 4.326118806272203
+      },
+      "blend": {
+        "home_goals": 1.4631717081990494,
+        "away_goals": 1.1693142362777562,
+        "home_corners": 5.085825682651242,
+        "away_corners": 4.322470293214862
+      },
+      "baseline": {
+        "home_goals": 1.552263059033251,
+        "away_goals": 1.2897726844412325,
+        "home_corners": 5.075742090754591,
+        "away_corners": 4.383268431811767
+      }
+    },
+    "largest_leagues": {
+      "406": {
+        "name": "Segunda Federaci\u00f3n",
+        "metrics": {
+          "form": {
+            "home_goals": {
+              "matches": 384,
+              "mae": 0.931470463044,
+              "poisson_deviance": 1.169188322169
+            },
+            "away_goals": {
+              "matches": 384,
+              "mae": 0.780780742967,
+              "poisson_deviance": 1.131293585336
+            },
+            "home_corners": {
+              "matches": 382,
+              "mae": 2.201911404256,
+              "poisson_deviance": 1.567841738317
+            },
+            "away_corners": {
+              "matches": 382,
+              "mae": 1.88071670132,
+              "poisson_deviance": 1.407573305176
+            },
+            "total_goals": {
+              "matches": 384,
+              "mae": 1.220602484142,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 382,
+              "mae": 2.779974123159,
+              "poisson_deviance": null
+            }
+          },
+          "catboost": {
+            "home_goals": {
+              "matches": 384,
+              "mae": 0.92748635289,
+              "poisson_deviance": 1.166924045182
+            },
+            "away_goals": {
+              "matches": 384,
+              "mae": 0.774579449377,
+              "poisson_deviance": 1.127475056344
+            },
+            "home_corners": {
+              "matches": 382,
+              "mae": 2.202248876421,
+              "poisson_deviance": 1.579239922898
+            },
+            "away_corners": {
+              "matches": 382,
+              "mae": 1.875218636328,
+              "poisson_deviance": 1.402605444793
+            },
+            "total_goals": {
+              "matches": 384,
+              "mae": 1.204613975717,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 382,
+              "mae": 2.770382950291,
+              "poisson_deviance": null
+            }
+          },
+          "shots": {
+            "home_goals": {
+              "matches": 384,
+              "mae": 0.945529501917,
+              "poisson_deviance": 1.171863570999
+            },
+            "away_goals": {
+              "matches": 384,
+              "mae": 0.7853714166,
+              "poisson_deviance": 1.145360718437
+            },
+            "home_corners": {
+              "matches": 382,
+              "mae": 2.276714297161,
+              "poisson_deviance": 1.792021920799
+            },
+            "away_corners": {
+              "matches": 382,
+              "mae": 1.867233239626,
+              "poisson_deviance": 1.426666902316
+            },
+            "total_goals": {
+              "matches": 384,
+              "mae": 1.228622856542,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 382,
+              "mae": 2.901903446954,
+              "poisson_deviance": null
+            }
+          },
+          "xg": {
+            "home_goals": {
+              "matches": 384,
+              "mae": 0.933895625864,
+              "poisson_deviance": 1.169223051397
+            },
+            "away_goals": {
+              "matches": 384,
+              "mae": 0.778728552809,
+              "poisson_deviance": 1.136808025532
+            },
+            "home_corners": {
+              "matches": 382,
+              "mae": 2.207899709677,
+              "poisson_deviance": 1.580804647971
+            },
+            "away_corners": {
+              "matches": 382,
+              "mae": 1.879519201823,
+              "poisson_deviance": 1.414668479179
+            },
+            "total_goals": {
+              "matches": 384,
+              "mae": 1.219431444116,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 382,
+              "mae": 2.786175702292,
+              "poisson_deviance": null
+            }
+          },
+          "blend": {
+            "home_goals": {
+              "matches": 384,
+              "mae": 0.929277231887,
+              "poisson_deviance": 1.167062464737
+            },
+            "away_goals": {
+              "matches": 384,
+              "mae": 0.776993076084,
+              "poisson_deviance": 1.128424131736
+            },
+            "home_corners": {
+              "matches": 382,
+              "mae": 2.201730119265,
+              "poisson_deviance": 1.572416707402
+            },
+            "away_corners": {
+              "matches": 382,
+              "mae": 1.877484101806,
+              "poisson_deviance": 1.404162389523
+            },
+            "total_goals": {
+              "matches": 384,
+              "mae": 1.211952237935,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 382,
+              "mae": 2.772976709568,
+              "poisson_deviance": null
+            }
+          },
+          "baseline": {
+            "home_goals": {
+              "matches": 384,
+              "mae": 1.005217789506,
+              "poisson_deviance": 1.241339546016
+            },
+            "away_goals": {
+              "matches": 384,
+              "mae": 0.857833676919,
+              "poisson_deviance": 1.230250983518
+            },
+            "home_corners": {
+              "matches": 382,
+              "mae": 2.31637942906,
+              "poisson_deviance": 1.712125965005
+            },
+            "away_corners": {
+              "matches": 382,
+              "mae": 1.963794602654,
+              "poisson_deviance": 1.486446070458
+            },
+            "total_goals": {
+              "matches": 384,
+              "mae": 1.289838243094,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 382,
+              "mae": 2.836385282055,
+              "poisson_deviance": null
+            }
+          }
+        }
+      },
+      "376": {
+        "name": "Primera Federaci\u00f3n",
+        "metrics": {
+          "form": {
+            "home_goals": {
+              "matches": 207,
+              "mae": 0.895045501354,
+              "poisson_deviance": 1.108469209997
+            },
+            "away_goals": {
+              "matches": 207,
+              "mae": 0.783113194664,
+              "poisson_deviance": 1.123597229492
+            },
+            "home_corners": {
+              "matches": 207,
+              "mae": 2.177571474794,
+              "poisson_deviance": 1.458544495337
+            },
+            "away_corners": {
+              "matches": 207,
+              "mae": 1.990481617214,
+              "poisson_deviance": 1.59444923539
+            },
+            "total_goals": {
+              "matches": 207,
+              "mae": 1.216780860255,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 207,
+              "mae": 2.521749676146,
+              "poisson_deviance": null
+            }
+          },
+          "catboost": {
+            "home_goals": {
+              "matches": 207,
+              "mae": 0.897769908175,
+              "poisson_deviance": 1.116144522349
+            },
+            "away_goals": {
+              "matches": 207,
+              "mae": 0.782360493902,
+              "poisson_deviance": 1.123688852554
+            },
+            "home_corners": {
+              "matches": 207,
+              "mae": 2.160182662162,
+              "poisson_deviance": 1.441387949027
+            },
+            "away_corners": {
+              "matches": 207,
+              "mae": 1.965059958137,
+              "poisson_deviance": 1.579681721434
+            },
+            "total_goals": {
+              "matches": 207,
+              "mae": 1.222755059503,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 207,
+              "mae": 2.520664130351,
+              "poisson_deviance": null
+            }
+          },
+          "shots": {
+            "home_goals": {
+              "matches": 207,
+              "mae": 0.883288882679,
+              "poisson_deviance": 1.108999828452
+            },
+            "away_goals": {
+              "matches": 207,
+              "mae": 0.782172540116,
+              "poisson_deviance": 1.128785430313
+            },
+            "home_corners": {
+              "matches": 207,
+              "mae": 2.162253219192,
+              "poisson_deviance": 1.449246207028
+            },
+            "away_corners": {
+              "matches": 207,
+              "mae": 1.968604759319,
+              "poisson_deviance": 1.591865870275
+            },
+            "total_goals": {
+              "matches": 207,
+              "mae": 1.204873787467,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 207,
+              "mae": 2.51355514604,
+              "poisson_deviance": null
+            }
+          },
+          "xg": {
+            "home_goals": {
+              "matches": 207,
+              "mae": 0.8909730672,
+              "poisson_deviance": 1.111308516588
+            },
+            "away_goals": {
+              "matches": 207,
+              "mae": 0.783794493233,
+              "poisson_deviance": 1.124368604881
+            },
+            "home_corners": {
+              "matches": 207,
+              "mae": 2.175431264973,
+              "poisson_deviance": 1.450490871006
+            },
+            "away_corners": {
+              "matches": 207,
+              "mae": 1.983513382762,
+              "poisson_deviance": 1.59404569001
+            },
+            "total_goals": {
+              "matches": 207,
+              "mae": 1.215108167047,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 207,
+              "mae": 2.520511954083,
+              "poisson_deviance": null
+            }
+          },
+          "blend": {
+            "home_goals": {
+              "matches": 207,
+              "mae": 0.896302351122,
+              "poisson_deviance": 1.111795691545
+            },
+            "away_goals": {
+              "matches": 207,
+              "mae": 0.78192617162,
+              "poisson_deviance": 1.122937597015
+            },
+            "home_corners": {
+              "matches": 207,
+              "mae": 2.168877068478,
+              "poisson_deviance": 1.449182008828
+            },
+            "away_corners": {
+              "matches": 207,
+              "mae": 1.977391219201,
+              "poisson_deviance": 1.586071447161
+            },
+            "total_goals": {
+              "matches": 207,
+              "mae": 1.219701028277,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 207,
+              "mae": 2.520415155093,
+              "poisson_deviance": null
+            }
+          },
+          "baseline": {
+            "home_goals": {
+              "matches": 207,
+              "mae": 0.958463345183,
+              "poisson_deviance": 1.154366382599
+            },
+            "away_goals": {
+              "matches": 207,
+              "mae": 0.872760681185,
+              "poisson_deviance": 1.205739714318
+            },
+            "home_corners": {
+              "matches": 207,
+              "mae": 2.247387856069,
+              "poisson_deviance": 1.545415328924
+            },
+            "away_corners": {
+              "matches": 207,
+              "mae": 2.128971844968,
+              "poisson_deviance": 1.716659385357
+            },
+            "total_goals": {
+              "matches": 207,
+              "mae": 1.307011791609,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 207,
+              "mae": 2.562834680956,
+              "poisson_deviance": null
+            }
+          }
+        }
+      },
+      "165": {
+        "name": "CFL",
+        "metrics": {
+          "form": {
+            "home_goals": {
+              "matches": 168,
+              "mae": 0.991079825552,
+              "poisson_deviance": 1.131040806611
+            },
+            "away_goals": {
+              "matches": 168,
+              "mae": 0.930386511512,
+              "poisson_deviance": 1.176626464465
+            },
+            "home_corners": {
+              "matches": 168,
+              "mae": 2.257415007754,
+              "poisson_deviance": 1.449936154382
+            },
+            "away_corners": {
+              "matches": 168,
+              "mae": 2.010473720769,
+              "poisson_deviance": 1.3829465039
+            },
+            "total_goals": {
+              "matches": 168,
+              "mae": 1.434294786942,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 168,
+              "mae": 2.704508844931,
+              "poisson_deviance": null
+            }
+          },
+          "catboost": {
+            "home_goals": {
+              "matches": 168,
+              "mae": 0.995577014054,
+              "poisson_deviance": 1.141097345326
+            },
+            "away_goals": {
+              "matches": 168,
+              "mae": 0.950103396453,
+              "poisson_deviance": 1.199621252813
+            },
+            "home_corners": {
+              "matches": 168,
+              "mae": 2.277565365784,
+              "poisson_deviance": 1.458675851491
+            },
+            "away_corners": {
+              "matches": 168,
+              "mae": 2.024693780598,
+              "poisson_deviance": 1.391036739116
+            },
+            "total_goals": {
+              "matches": 168,
+              "mae": 1.451231988296,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 168,
+              "mae": 2.715039273382,
+              "poisson_deviance": null
+            }
+          },
+          "shots": {
+            "home_goals": {
+              "matches": 168,
+              "mae": 1.000640826573,
+              "poisson_deviance": 1.13062720263
+            },
+            "away_goals": {
+              "matches": 168,
+              "mae": 0.943203271245,
+              "poisson_deviance": 1.180742571475
+            },
+            "home_corners": {
+              "matches": 168,
+              "mae": 2.424669824967,
+              "poisson_deviance": 1.772779507446
+            },
+            "away_corners": {
+              "matches": 168,
+              "mae": 2.011112164244,
+              "poisson_deviance": 1.401486797381
+            },
+            "total_goals": {
+              "matches": 168,
+              "mae": 1.445964955065,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 168,
+              "mae": 2.955346949615,
+              "poisson_deviance": null
+            }
+          },
+          "xg": {
+            "home_goals": {
+              "matches": 168,
+              "mae": 0.991193188618,
+              "poisson_deviance": 1.130679061039
+            },
+            "away_goals": {
+              "matches": 168,
+              "mae": 0.930487530054,
+              "poisson_deviance": 1.176730122969
+            },
+            "home_corners": {
+              "matches": 168,
+              "mae": 2.266604304592,
+              "poisson_deviance": 1.46922808791
+            },
+            "away_corners": {
+              "matches": 168,
+              "mae": 2.011358588666,
+              "poisson_deviance": 1.374507521902
+            },
+            "total_goals": {
+              "matches": 168,
+              "mae": 1.434248669532,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 168,
+              "mae": 2.7171446597,
+              "poisson_deviance": null
+            }
+          },
+          "blend": {
+            "home_goals": {
+              "matches": 168,
+              "mae": 0.992838938195,
+              "poisson_deviance": 1.134677813904
+            },
+            "away_goals": {
+              "matches": 168,
+              "mae": 0.940210220791,
+              "poisson_deviance": 1.186508733132
+            },
+            "home_corners": {
+              "matches": 168,
+              "mae": 2.266185050519,
+              "poisson_deviance": 1.452389355044
+            },
+            "away_corners": {
+              "matches": 168,
+              "mae": 2.016481151613,
+              "poisson_deviance": 1.385533712096
+            },
+            "total_goals": {
+              "matches": 168,
+              "mae": 1.441562618519,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 168,
+              "mae": 2.706010065009,
+              "poisson_deviance": null
+            }
+          },
+          "baseline": {
+            "home_goals": {
+              "matches": 168,
+              "mae": 1.009714800375,
+              "poisson_deviance": 1.181905392003
+            },
+            "away_goals": {
+              "matches": 168,
+              "mae": 0.963827798741,
+              "poisson_deviance": 1.260288517811
+            },
+            "home_corners": {
+              "matches": 168,
+              "mae": 2.363058921864,
+              "poisson_deviance": 1.631186331944
+            },
+            "away_corners": {
+              "matches": 168,
+              "mae": 2.001393214349,
+              "poisson_deviance": 1.37486412166
+            },
+            "total_goals": {
+              "matches": 168,
+              "mae": 1.394985383087,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 168,
+              "mae": 2.804457450161,
+              "poisson_deviance": null
+            }
+          }
+        }
+      },
+      "700": {
+        "name": "J1 League",
+        "metrics": {
+          "form": {
+            "home_goals": {
+              "matches": 145,
+              "mae": 0.840693029546,
+              "poisson_deviance": 1.000596485684
+            },
+            "away_goals": {
+              "matches": 145,
+              "mae": 0.76219953934,
+              "poisson_deviance": 1.09133510822
+            },
+            "home_corners": {
+              "matches": 145,
+              "mae": 2.066324132509,
+              "poisson_deviance": 1.362148898236
+            },
+            "away_corners": {
+              "matches": 145,
+              "mae": 1.960415532882,
+              "poisson_deviance": 1.403853007308
+            },
+            "total_goals": {
+              "matches": 145,
+              "mae": 1.1426089416,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 145,
+              "mae": 2.542619723228,
+              "poisson_deviance": null
+            }
+          },
+          "catboost": {
+            "home_goals": {
+              "matches": 145,
+              "mae": 0.832316431056,
+              "poisson_deviance": 0.997283347027
+            },
+            "away_goals": {
+              "matches": 145,
+              "mae": 0.760648475909,
+              "poisson_deviance": 1.094097748403
+            },
+            "home_corners": {
+              "matches": 145,
+              "mae": 2.079462422711,
+              "poisson_deviance": 1.373307028735
+            },
+            "away_corners": {
+              "matches": 145,
+              "mae": 1.96009637333,
+              "poisson_deviance": 1.399893554847
+            },
+            "total_goals": {
+              "matches": 145,
+              "mae": 1.134201771298,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 145,
+              "mae": 2.538947020114,
+              "poisson_deviance": null
+            }
+          },
+          "shots": {
+            "home_goals": {
+              "matches": 145,
+              "mae": 0.837290969511,
+              "poisson_deviance": 0.995734267961
+            },
+            "away_goals": {
+              "matches": 145,
+              "mae": 0.765859529325,
+              "poisson_deviance": 1.098880311204
+            },
+            "home_corners": {
+              "matches": 145,
+              "mae": 2.078381424446,
+              "poisson_deviance": 1.365896640792
+            },
+            "away_corners": {
+              "matches": 145,
+              "mae": 1.971228822533,
+              "poisson_deviance": 1.42361061479
+            },
+            "total_goals": {
+              "matches": 145,
+              "mae": 1.140316533981,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 145,
+              "mae": 2.543992435887,
+              "poisson_deviance": null
+            }
+          },
+          "xg": {
+            "home_goals": {
+              "matches": 145,
+              "mae": 0.841008090375,
+              "poisson_deviance": 1.000490956558
+            },
+            "away_goals": {
+              "matches": 145,
+              "mae": 0.765141156693,
+              "poisson_deviance": 1.10004604298
+            },
+            "home_corners": {
+              "matches": 145,
+              "mae": 2.062174840278,
+              "poisson_deviance": 1.353765793045
+            },
+            "away_corners": {
+              "matches": 145,
+              "mae": 1.967771609598,
+              "poisson_deviance": 1.41772985869
+            },
+            "total_goals": {
+              "matches": 145,
+              "mae": 1.135288668843,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 145,
+              "mae": 2.537266719032,
+              "poisson_deviance": null
+            }
+          },
+          "blend": {
+            "home_goals": {
+              "matches": 145,
+              "mae": 0.836405654083,
+              "poisson_deviance": 0.998158240343
+            },
+            "away_goals": {
+              "matches": 145,
+              "mae": 0.760833476237,
+              "poisson_deviance": 1.091981093493
+            },
+            "home_corners": {
+              "matches": 145,
+              "mae": 2.07289327761,
+              "poisson_deviance": 1.366753277604
+            },
+            "away_corners": {
+              "matches": 145,
+              "mae": 1.960255953106,
+              "poisson_deviance": 1.400583989261
+            },
+            "total_goals": {
+              "matches": 145,
+              "mae": 1.138405356449,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 145,
+              "mae": 2.538571777948,
+              "poisson_deviance": null
+            }
+          },
+          "baseline": {
+            "home_goals": {
+              "matches": 145,
+              "mae": 0.884120056889,
+              "poisson_deviance": 1.02993838871
+            },
+            "away_goals": {
+              "matches": 145,
+              "mae": 0.819833645595,
+              "poisson_deviance": 1.11869329262
+            },
+            "home_corners": {
+              "matches": 145,
+              "mae": 2.081530742751,
+              "poisson_deviance": 1.361391952278
+            },
+            "away_corners": {
+              "matches": 145,
+              "mae": 1.986043334917,
+              "poisson_deviance": 1.446432428795
+            },
+            "total_goals": {
+              "matches": 145,
+              "mae": 1.182939303968,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 145,
+              "mae": 2.653303538624,
+              "poisson_deviance": null
+            }
+          }
+        }
+      },
+      "708": {
+        "name": "J2 League",
+        "metrics": {
+          "form": {
+            "home_goals": {
+              "matches": 144,
+              "mae": 0.869136479045,
+              "poisson_deviance": 1.041654078309
+            },
+            "away_goals": {
+              "matches": 144,
+              "mae": 0.789129060403,
+              "poisson_deviance": 1.106968490507
+            },
+            "home_corners": {
+              "matches": 144,
+              "mae": 1.973964290687,
+              "poisson_deviance": 1.45026087694
+            },
+            "away_corners": {
+              "matches": 144,
+              "mae": 1.986998347569,
+              "poisson_deviance": 1.401514138554
+            },
+            "total_goals": {
+              "matches": 144,
+              "mae": 1.371873096093,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 144,
+              "mae": 2.372541930491,
+              "poisson_deviance": null
+            }
+          },
+          "catboost": {
+            "home_goals": {
+              "matches": 144,
+              "mae": 0.862707177376,
+              "poisson_deviance": 1.038595536002
+            },
+            "away_goals": {
+              "matches": 144,
+              "mae": 0.792652168341,
+              "poisson_deviance": 1.109945431409
+            },
+            "home_corners": {
+              "matches": 144,
+              "mae": 1.994332682036,
+              "poisson_deviance": 1.465864402301
+            },
+            "away_corners": {
+              "matches": 144,
+              "mae": 1.988858309947,
+              "poisson_deviance": 1.399253556141
+            },
+            "total_goals": {
+              "matches": 144,
+              "mae": 1.371105534118,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 144,
+              "mae": 2.371506559453,
+              "poisson_deviance": null
+            }
+          },
+          "shots": {
+            "home_goals": {
+              "matches": 144,
+              "mae": 0.855257730434,
+              "poisson_deviance": 1.02857428228
+            },
+            "away_goals": {
+              "matches": 144,
+              "mae": 0.78443601229,
+              "poisson_deviance": 1.106280231166
+            },
+            "home_corners": {
+              "matches": 144,
+              "mae": 1.978949084309,
+              "poisson_deviance": 1.452849476958
+            },
+            "away_corners": {
+              "matches": 144,
+              "mae": 1.991608189354,
+              "poisson_deviance": 1.419972324203
+            },
+            "total_goals": {
+              "matches": 144,
+              "mae": 1.360288282297,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 144,
+              "mae": 2.367975917815,
+              "poisson_deviance": null
+            }
+          },
+          "xg": {
+            "home_goals": {
+              "matches": 144,
+              "mae": 0.861986327224,
+              "poisson_deviance": 1.037262611937
+            },
+            "away_goals": {
+              "matches": 144,
+              "mae": 0.786237441825,
+              "poisson_deviance": 1.10181286319
+            },
+            "home_corners": {
+              "matches": 144,
+              "mae": 1.998070666962,
+              "poisson_deviance": 1.469330776253
+            },
+            "away_corners": {
+              "matches": 144,
+              "mae": 1.993023432743,
+              "poisson_deviance": 1.41019849413
+            },
+            "total_goals": {
+              "matches": 144,
+              "mae": 1.365593233771,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 144,
+              "mae": 2.36412102275,
+              "poisson_deviance": null
+            }
+          },
+          "blend": {
+            "home_goals": {
+              "matches": 144,
+              "mae": 0.86592182821,
+              "poisson_deviance": 1.039711931717
+            },
+            "away_goals": {
+              "matches": 144,
+              "mae": 0.789162414344,
+              "poisson_deviance": 1.107668653309
+            },
+            "home_corners": {
+              "matches": 144,
+              "mae": 1.983773916438,
+              "poisson_deviance": 1.457018120188
+            },
+            "away_corners": {
+              "matches": 144,
+              "mae": 1.987928328758,
+              "poisson_deviance": 1.399490151273
+            },
+            "total_goals": {
+              "matches": 144,
+              "mae": 1.371300945533,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 144,
+              "mae": 2.370922579325,
+              "poisson_deviance": null
+            }
+          },
+          "baseline": {
+            "home_goals": {
+              "matches": 144,
+              "mae": 0.940513437229,
+              "poisson_deviance": 1.127521731485
+            },
+            "away_goals": {
+              "matches": 144,
+              "mae": 0.818026259579,
+              "poisson_deviance": 1.09443200322
+            },
+            "home_corners": {
+              "matches": 144,
+              "mae": 1.945612261684,
+              "poisson_deviance": 1.405712318618
+            },
+            "away_corners": {
+              "matches": 144,
+              "mae": 1.931610973475,
+              "poisson_deviance": 1.358515947807
+            },
+            "total_goals": {
+              "matches": 144,
+              "mae": 1.425987496531,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 144,
+              "mae": 2.380383709844,
+              "poisson_deviance": null
+            }
+          }
+        }
+      }
+    },
+    "paired_vs_form": {
+      "catboost": {
+        "weeks": 14,
+        "metrics": {
+          "home_goals_mae": {
+            "delta": 0.00029575389586165374,
+            "interval95": [
+              -0.001756093121790443,
+              0.002236614156582294
+            ]
+          },
+          "home_goals_deviance": {
+            "delta": 0.0012512376110049039,
+            "interval95": [
+              -0.001155885741185044,
+              0.00401177867525871
+            ]
+          },
+          "away_goals_mae": {
+            "delta": 0.0014462534790091962,
+            "interval95": [
+              -0.0004647565698439861,
+              0.0034587863880180293
+            ]
+          },
+          "away_goals_deviance": {
+            "delta": 0.0012176027392222886,
+            "interval95": [
+              -0.0019054455696920854,
+              0.004638458263433736
+            ]
+          },
+          "home_corners_mae": {
+            "delta": 0.00012834041364261415,
+            "interval95": [
+              -0.003589295495386276,
+              0.0032847986035890757
+            ]
+          },
+          "home_corners_deviance": {
+            "delta": -0.000641749729486469,
+            "interval95": [
+              -0.005340553839517429,
+              0.0038203974590208614
+            ]
+          },
+          "away_corners_mae": {
+            "delta": -0.0007623667045410514,
+            "interval95": [
+              -0.0026629567234948523,
+              0.0009428850334013935
+            ]
+          },
+          "away_corners_deviance": {
+            "delta": 0.0016834092278097395,
+            "interval95": [
+              -0.0003479504819521839,
+              0.0033871444780999016
+            ]
+          },
+          "total_goals_mae": {
+            "delta": -0.0010284217988761135,
+            "interval95": [
+              -0.004201449026242111,
+              0.0023263881840099063
+            ]
+          },
+          "total_corners_mae": {
+            "delta": -0.002082439083993256,
+            "interval95": [
+              -0.005321468666513202,
+              0.0009760471514673754
+            ]
+          }
+        }
+      },
+      "shots": {
+        "weeks": 14,
+        "metrics": {
+          "home_goals_mae": {
+            "delta": -0.0010544344528353954,
+            "interval95": [
+              -0.0028654106438482188,
+              0.0006769079620307174
+            ]
+          },
+          "home_goals_deviance": {
+            "delta": -0.00489521244742798,
+            "interval95": [
+              -0.008793985436267507,
+              -0.0013026599092717363
+            ]
+          },
+          "away_goals_mae": {
+            "delta": 0.0018262359692897887,
+            "interval95": [
+              0.0004195964309513344,
+              0.003362212184610635
+            ]
+          },
+          "away_goals_deviance": {
+            "delta": 0.0009866573149087967,
+            "interval95": [
+              -0.0014892648576538393,
+              0.003921333625783228
+            ]
+          },
+          "home_corners_mae": {
+            "delta": -5.809638557021491e-05,
+            "interval95": [
+              -0.005015409069045851,
+              0.004564882008741374
+            ]
+          },
+          "home_corners_deviance": {
+            "delta": 0.015651922794120827,
+            "interval95": [
+              0.009664299143639723,
+              0.02189284103234592
+            ]
+          },
+          "away_corners_mae": {
+            "delta": -0.005306165241211277,
+            "interval95": [
+              -0.008623440278056674,
+              -0.002084022732815102
+            ]
+          },
+          "away_corners_deviance": {
+            "delta": 0.0009567253217602945,
+            "interval95": [
+              -0.0030496994062378076,
+              0.005091518629419467
+            ]
+          },
+          "total_goals_mae": {
+            "delta": -0.0004440640805569376,
+            "interval95": [
+              -0.0032613732369811774,
+              0.0021688968072661585
+            ]
+          },
+          "total_corners_mae": {
+            "delta": 0.012673146444195442,
+            "interval95": [
+              0.0065619430605266885,
+              0.019446475219869995
+            ]
+          }
+        }
+      },
+      "xg": {
+        "weeks": 14,
+        "metrics": {
+          "home_goals_mae": {
+            "delta": -0.0012528086072781635,
+            "interval95": [
+              -0.0020759666127590603,
+              -0.0005382069249576127
+            ]
+          },
+          "home_goals_deviance": {
+            "delta": -0.002335602956262914,
+            "interval95": [
+              -0.004002307457673968,
+              -0.0009769273923028593
+            ]
+          },
+          "away_goals_mae": {
+            "delta": 0.0008629829519135159,
+            "interval95": [
+              -0.00011125064819911077,
+              0.0017555031787506673
+            ]
+          },
+          "away_goals_deviance": {
+            "delta": 0.0014475432994487817,
+            "interval95": [
+              0.00016531164509817043,
+              0.0026834261809670344
+            ]
+          },
+          "home_corners_mae": {
+            "delta": 0.0007951266368934918,
+            "interval95": [
+              -0.002096764967325426,
+              0.0036681773404418916
+            ]
+          },
+          "home_corners_deviance": {
+            "delta": -0.0012499329228409283,
+            "interval95": [
+              -0.004357986769302585,
+              0.0020982737061249843
+            ]
+          },
+          "away_corners_mae": {
+            "delta": -0.0015338000299003427,
+            "interval95": [
+              -0.003534300054371887,
+              0.0004327227043239461
+            ]
+          },
+          "away_corners_deviance": {
+            "delta": -0.0020058804221546227,
+            "interval95": [
+              -0.003936389474020969,
+              -0.00012064366823966654
+            ]
+          },
+          "total_goals_mae": {
+            "delta": 8.655148678595656e-06,
+            "interval95": [
+              -0.0010996794711828825,
+              0.0010307652535107125
+            ]
+          },
+          "total_corners_mae": {
+            "delta": 0.0022078143403300903,
+            "interval95": [
+              4.658917862068712e-05,
+              0.004669150488639607
+            ]
+          }
+        }
+      },
+      "blend": {
+        "weeks": 14,
+        "metrics": {
+          "home_goals_mae": {
+            "delta": -0.00028689304539122136,
+            "interval95": [
+              -0.0013379758023616425,
+              0.0006809536458965371
+            ]
+          },
+          "home_goals_deviance": {
+            "delta": -0.0006692041106761189,
+            "interval95": [
+              -0.0019050918169395484,
+              0.0007421692838790068
+            ]
+          },
+          "away_goals_mae": {
+            "delta": 8.804368183951696e-05,
+            "interval95": [
+              -0.0008517074528613496,
+              0.001089099091050996
+            ]
+          },
+          "away_goals_deviance": {
+            "delta": -0.0007900175481888388,
+            "interval95": [
+              -0.002338462109394568,
+              0.0009192719727536526
+            ]
+          },
+          "home_corners_mae": {
+            "delta": -0.0013469161858497853,
+            "interval95": [
+              -0.0032538233541769533,
+              0.0003118354273632397
+            ]
+          },
+          "home_corners_deviance": {
+            "delta": -0.002123844723104928,
+            "interval95": [
+              -0.004451058096577877,
+              8.970771439645647e-05
+            ]
+          },
+          "away_corners_mae": {
+            "delta": -0.0013387900204227237,
+            "interval95": [
+              -0.0022346991701070974,
+              -0.0005369855200141267
+            ]
+          },
+          "away_corners_deviance": {
+            "delta": -0.0006674514093258146,
+            "interval95": [
+              -0.0016521196115427564,
+              0.0001779863269078626
+            ]
+          },
+          "total_goals_mae": {
+            "delta": -0.0012616991431415763,
+            "interval95": [
+              -0.002806102275101591,
+              0.00042526393762266294
+            ]
+          },
+          "total_corners_mae": {
+            "delta": -0.0025505963792556803,
+            "interval95": [
+              -0.0043791576196674535,
+              -0.0008428900133760407
+            ]
+          }
+        }
+      }
+    },
+    "relative_to_baseline_percent": {
+      "form": {
+        "home_goals": {
+          "mae": -6.442364863777971,
+          "poisson_deviance": -7.045320873096039
+        },
+        "away_goals": {
+          "mae": -6.958398647047892,
+          "poisson_deviance": -6.555677917921676
+        },
+        "home_corners": {
+          "mae": -3.92349378663559,
+          "poisson_deviance": -7.436269045653732
+        },
+        "away_corners": {
+          "mae": -4.282101086744694,
+          "poisson_deviance": -7.314372209020115
+        },
+        "total_goals": {
+          "mae": -3.0358222373686017
+        },
+        "total_corners": {
+          "mae": -2.0250033424361713
+        }
+      },
+      "catboost": {
+        "home_goals": {
+          "mae": -6.413727263746216,
+          "poisson_deviance": -6.945481513431462
+        },
+        "away_goals": {
+          "mae": -6.7996656269255995,
+          "poisson_deviance": -6.456512333420939
+        },
+        "home_corners": {
+          "mae": -3.917759921886621,
+          "poisson_deviance": -7.475532260664163
+        },
+        "away_corners": {
+          "mae": -4.318804922756936,
+          "poisson_deviance": -7.211452177396049
+        },
+        "total_goals": {
+          "mae": -3.1111748841930353
+        },
+        "total_corners": {
+          "mae": -2.1011928288521275
+        }
+      },
+      "shots": {
+        "home_goals": {
+          "mae": -6.54446486155692,
+          "poisson_deviance": -7.435922044235466
+        },
+        "away_goals": {
+          "mae": -6.757960788107853,
+          "poisson_deviance": -6.475321290747649
+        },
+        "home_corners": {
+          "mae": -3.926089358861151,
+          "poisson_deviance": -6.478660834452265
+        },
+        "away_corners": {
+          "mae": -4.537564261643235,
+          "poisson_deviance": -7.255880073680698
+        },
+        "total_goals": {
+          "mae": -3.068358891001921
+        },
+        "total_corners": {
+          "mae": -1.5613352686561388
+        }
+      },
+      "xg": {
+        "home_goals": {
+          "mae": -6.5636732633927775,
+          "poisson_deviance": -7.231684439542185
+        },
+        "away_goals": {
+          "mae": -6.863682269681092,
+          "poisson_deviance": -6.437785215533898
+        },
+        "home_corners": {
+          "mae": -3.8879699134239387,
+          "poisson_deviance": -7.51274182444488
+        },
+        "away_corners": {
+          "mae": -4.355945267514228,
+          "poisson_deviance": -7.437007438192289
+        },
+        "total_goals": {
+          "mae": -3.035188073146211
+        },
+        "total_corners": {
+          "mae": -1.9442267943800995
+        }
+      },
+      "blend": {
+        "home_goals": {
+          "mae": -6.47014447508899,
+          "poisson_deviance": -7.098718332810927
+        },
+        "away_goals": {
+          "mae": -6.948735445023157,
+          "poisson_deviance": -6.620019553665369
+        },
+        "home_corners": {
+          "mae": -3.9836699618404525,
+          "poisson_deviance": -7.566209064698004
+        },
+        "away_corners": {
+          "mae": -4.346556589671746,
+          "poisson_deviance": -7.355178757470815
+        },
+        "total_goals": {
+          "mae": -3.1282671564562325
+        },
+        "total_corners": {
+          "mae": -2.118321139659385
+        }
+      }
+    }
+  },
+  "autumn_2025": {
+    "fit_predict_seconds": {
+      "form": 1.159,
+      "catboost": 23.659,
+      "shots": 1.774,
+      "xg": 1.458
+    },
+    "metrics": {
+      "form": {
+        "home_goals": {
+          "matches": 11194,
+          "mae": 0.973418162905,
+          "poisson_deviance": 1.155906367509
+        },
+        "away_goals": {
+          "matches": 11194,
+          "mae": 0.888389089927,
+          "poisson_deviance": 1.196420369912
+        },
+        "home_corners": {
+          "matches": 11088,
+          "mae": 2.15449816726,
+          "poisson_deviance": 1.535651539713
+        },
+        "away_corners": {
+          "matches": 11088,
+          "mae": 1.976534648631,
+          "poisson_deviance": 1.525410296257
+        },
+        "total_goals": {
+          "matches": 11194,
+          "mae": 1.330687119369,
+          "poisson_deviance": null
+        },
+        "total_corners": {
+          "matches": 11088,
+          "mae": 2.66149179431,
+          "poisson_deviance": null
+        }
+      },
+      "catboost": {
+        "home_goals": {
+          "matches": 11194,
+          "mae": 0.978188918893,
+          "poisson_deviance": 1.160386904754
+        },
+        "away_goals": {
+          "matches": 11194,
+          "mae": 0.891830605723,
+          "poisson_deviance": 1.198081338196
+        },
+        "home_corners": {
+          "matches": 11088,
+          "mae": 2.152578730563,
+          "poisson_deviance": 1.533161117345
+        },
+        "away_corners": {
+          "matches": 11088,
+          "mae": 1.973087769634,
+          "poisson_deviance": 1.524624628372
+        },
+        "total_goals": {
+          "matches": 11194,
+          "mae": 1.330767222721,
+          "poisson_deviance": null
+        },
+        "total_corners": {
+          "matches": 11088,
+          "mae": 2.657795303579,
+          "poisson_deviance": null
+        }
+      },
+      "shots": {
+        "home_goals": {
+          "matches": 11194,
+          "mae": 0.969738044672,
+          "poisson_deviance": 1.148004146064
+        },
+        "away_goals": {
+          "matches": 11194,
+          "mae": 0.888111050776,
+          "poisson_deviance": 1.190553402848
+        },
+        "home_corners": {
+          "matches": 11088,
+          "mae": 2.149408100198,
+          "poisson_deviance": 1.528556847141
+        },
+        "away_corners": {
+          "matches": 11088,
+          "mae": 1.975808027967,
+          "poisson_deviance": 1.522279640534
+        },
+        "total_goals": {
+          "matches": 11194,
+          "mae": 1.33022625623,
+          "poisson_deviance": null
+        },
+        "total_corners": {
+          "matches": 11088,
+          "mae": 2.663249988084,
+          "poisson_deviance": null
+        }
+      },
+      "xg": {
+        "home_goals": {
+          "matches": 11194,
+          "mae": 0.970247223243,
+          "poisson_deviance": 1.150905486618
+        },
+        "away_goals": {
+          "matches": 11194,
+          "mae": 0.88651187703,
+          "poisson_deviance": 1.191495104662
+        },
+        "home_corners": {
+          "matches": 11088,
+          "mae": 2.151950896215,
+          "poisson_deviance": 1.530577194726
+        },
+        "away_corners": {
+          "matches": 11088,
+          "mae": 1.972921967392,
+          "poisson_deviance": 1.521799915538
+        },
+        "total_goals": {
+          "matches": 11194,
+          "mae": 1.329900996254,
+          "poisson_deviance": null
+        },
+        "total_corners": {
+          "matches": 11088,
+          "mae": 2.66299882817,
+          "poisson_deviance": null
+        }
+      },
+      "blend": {
+        "home_goals": {
+          "matches": 11194,
+          "mae": 0.974889153817,
+          "poisson_deviance": 1.155805646351
+        },
+        "away_goals": {
+          "matches": 11194,
+          "mae": 0.889420334936,
+          "poisson_deviance": 1.195935937773
+        },
+        "home_corners": {
+          "matches": 11088,
+          "mae": 2.151968712676,
+          "poisson_deviance": 1.532472925547
+        },
+        "away_corners": {
+          "matches": 11088,
+          "mae": 1.973850406325,
+          "poisson_deviance": 1.523461693334
+        },
+        "total_goals": {
+          "matches": 11194,
+          "mae": 1.329399596012,
+          "poisson_deviance": null
+        },
+        "total_corners": {
+          "matches": 11088,
+          "mae": 2.658356271746,
+          "poisson_deviance": null
+        }
+      },
+      "baseline": {
+        "home_goals": {
+          "matches": 11194,
+          "mae": 1.045201122036,
+          "poisson_deviance": 1.25681203652
+        },
+        "away_goals": {
+          "matches": 11194,
+          "mae": 0.95012074378,
+          "poisson_deviance": 1.291249950367
+        },
+        "home_corners": {
+          "matches": 11088,
+          "mae": 2.243316679316,
+          "poisson_deviance": 1.660707083496
+        },
+        "away_corners": {
+          "matches": 11088,
+          "mae": 2.068870423896,
+          "poisson_deviance": 1.653493783368
+        },
+        "total_goals": {
+          "matches": 11194,
+          "mae": 1.372852696946,
+          "poisson_deviance": null
+        },
+        "total_corners": {
+          "matches": 11088,
+          "mae": 2.707577351893,
+          "poisson_deviance": null
+        }
+      }
+    },
+    "calibration": {
+      "actual": {
+        "home_goals": 1.5100946935858495,
+        "away_goals": 1.236912631767018,
+        "home_corners": 5.041215728715729,
+        "away_corners": 4.320256132756133
+      },
+      "form": {
+        "home_goals": 1.486882960516044,
+        "away_goals": 1.2108825110378607,
+        "home_corners": 5.060970803218647,
+        "away_corners": 4.34425729051577
+      },
+      "catboost": {
+        "home_goals": 1.5058810907347904,
+        "away_goals": 1.2213499481733991,
+        "home_corners": 5.047090155197283,
+        "away_corners": 4.329555545870635
+      },
+      "shots": {
+        "home_goals": 1.5038539087137544,
+        "away_goals": 1.2207559157816135,
+        "home_corners": 5.066737112064114,
+        "away_corners": 4.37721552827256
+      },
+      "xg": {
+        "home_goals": 1.4855302643947506,
+        "away_goals": 1.2138000092184302,
+        "home_corners": 5.077771613805453,
+        "away_corners": 4.343991758993285
+      },
+      "blend": {
+        "home_goals": 1.496382025625417,
+        "away_goals": 1.2161162296056298,
+        "home_corners": 5.054030479207966,
+        "away_corners": 4.336906418193202
+      },
+      "baseline": {
+        "home_goals": 1.5696722824555562,
+        "away_goals": 1.304120514530785,
+        "home_corners": 5.05499629298932,
+        "away_corners": 4.364974575916464
+      }
+    },
+    "largest_leagues": {
+      "406": {
+        "name": "Segunda Federaci\u00f3n",
+        "metrics": {
+          "form": {
+            "home_goals": {
+              "matches": 427,
+              "mae": 0.90148105529,
+              "poisson_deviance": 1.105876294307
+            },
+            "away_goals": {
+              "matches": 427,
+              "mae": 0.746045300066,
+              "poisson_deviance": 1.090430658643
+            },
+            "home_corners": {
+              "matches": 427,
+              "mae": 2.084853960355,
+              "poisson_deviance": 1.424953309822
+            },
+            "away_corners": {
+              "matches": 427,
+              "mae": 1.75642330596,
+              "poisson_deviance": 1.320114507673
+            },
+            "total_goals": {
+              "matches": 427,
+              "mae": 1.253927578974,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 427,
+              "mae": 2.426066262078,
+              "poisson_deviance": null
+            }
+          },
+          "catboost": {
+            "home_goals": {
+              "matches": 427,
+              "mae": 0.899630074379,
+              "poisson_deviance": 1.104245808362
+            },
+            "away_goals": {
+              "matches": 427,
+              "mae": 0.746487121106,
+              "poisson_deviance": 1.089104290913
+            },
+            "home_corners": {
+              "matches": 427,
+              "mae": 2.089029677895,
+              "poisson_deviance": 1.435299161274
+            },
+            "away_corners": {
+              "matches": 427,
+              "mae": 1.757094285215,
+              "poisson_deviance": 1.319484570727
+            },
+            "total_goals": {
+              "matches": 427,
+              "mae": 1.25076427464,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 427,
+              "mae": 2.417504753625,
+              "poisson_deviance": null
+            }
+          },
+          "shots": {
+            "home_goals": {
+              "matches": 427,
+              "mae": 0.905277923442,
+              "poisson_deviance": 1.106476605575
+            },
+            "away_goals": {
+              "matches": 427,
+              "mae": 0.747352835365,
+              "poisson_deviance": 1.090303280174
+            },
+            "home_corners": {
+              "matches": 427,
+              "mae": 2.076114732592,
+              "poisson_deviance": 1.422178547527
+            },
+            "away_corners": {
+              "matches": 427,
+              "mae": 1.788355592202,
+              "poisson_deviance": 1.340558274812
+            },
+            "total_goals": {
+              "matches": 427,
+              "mae": 1.260681482948,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 427,
+              "mae": 2.433288419089,
+              "poisson_deviance": null
+            }
+          },
+          "xg": {
+            "home_goals": {
+              "matches": 427,
+              "mae": 0.904408949041,
+              "poisson_deviance": 1.102567041582
+            },
+            "away_goals": {
+              "matches": 427,
+              "mae": 0.743483408293,
+              "poisson_deviance": 1.087705761973
+            },
+            "home_corners": {
+              "matches": 427,
+              "mae": 2.071284268771,
+              "poisson_deviance": 1.417263207875
+            },
+            "away_corners": {
+              "matches": 427,
+              "mae": 1.76009816009,
+              "poisson_deviance": 1.321835911046
+            },
+            "total_goals": {
+              "matches": 427,
+              "mae": 1.257979310701,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 427,
+              "mae": 2.425141059727,
+              "poisson_deviance": null
+            }
+          },
+          "blend": {
+            "home_goals": {
+              "matches": 427,
+              "mae": 0.900329689183,
+              "poisson_deviance": 1.103966309594
+            },
+            "away_goals": {
+              "matches": 427,
+              "mae": 0.745435444731,
+              "poisson_deviance": 1.089277827457
+            },
+            "home_corners": {
+              "matches": 427,
+              "mae": 2.08573232375,
+              "poisson_deviance": 1.429346788261
+            },
+            "away_corners": {
+              "matches": 427,
+              "mae": 1.755973239311,
+              "poisson_deviance": 1.319102227824
+            },
+            "total_goals": {
+              "matches": 427,
+              "mae": 1.252278828253,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 427,
+              "mae": 2.421424357751,
+              "poisson_deviance": null
+            }
+          },
+          "baseline": {
+            "home_goals": {
+              "matches": 427,
+              "mae": 0.979552532386,
+              "poisson_deviance": 1.174719272821
+            },
+            "away_goals": {
+              "matches": 427,
+              "mae": 0.828890476095,
+              "poisson_deviance": 1.184407524892
+            },
+            "home_corners": {
+              "matches": 427,
+              "mae": 2.140107127497,
+              "poisson_deviance": 1.4827378414
+            },
+            "away_corners": {
+              "matches": 427,
+              "mae": 1.853204180383,
+              "poisson_deviance": 1.387394157075
+            },
+            "total_goals": {
+              "matches": 427,
+              "mae": 1.355879889368,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 427,
+              "mae": 2.499332940777,
+              "poisson_deviance": null
+            }
+          }
+        }
+      },
+      "376": {
+        "name": "Primera Federaci\u00f3n",
+        "metrics": {
+          "form": {
+            "home_goals": {
+              "matches": 225,
+              "mae": 0.885314900993,
+              "poisson_deviance": 1.074371594638
+            },
+            "away_goals": {
+              "matches": 225,
+              "mae": 0.846124966265,
+              "poisson_deviance": 1.322977890165
+            },
+            "home_corners": {
+              "matches": 225,
+              "mae": 2.21495291705,
+              "poisson_deviance": 1.594902064226
+            },
+            "away_corners": {
+              "matches": 225,
+              "mae": 1.764679911095,
+              "poisson_deviance": 1.290255103645
+            },
+            "total_goals": {
+              "matches": 225,
+              "mae": 1.218274026115,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 225,
+              "mae": 2.6572812876,
+              "poisson_deviance": null
+            }
+          },
+          "catboost": {
+            "home_goals": {
+              "matches": 225,
+              "mae": 0.882827428165,
+              "poisson_deviance": 1.075343088832
+            },
+            "away_goals": {
+              "matches": 225,
+              "mae": 0.842199180402,
+              "poisson_deviance": 1.318616506325
+            },
+            "home_corners": {
+              "matches": 225,
+              "mae": 2.214899384084,
+              "poisson_deviance": 1.602425990523
+            },
+            "away_corners": {
+              "matches": 225,
+              "mae": 1.769639303226,
+              "poisson_deviance": 1.300391708202
+            },
+            "total_goals": {
+              "matches": 225,
+              "mae": 1.213042265507,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 225,
+              "mae": 2.656927286227,
+              "poisson_deviance": null
+            }
+          },
+          "shots": {
+            "home_goals": {
+              "matches": 225,
+              "mae": 0.884720774971,
+              "poisson_deviance": 1.082102771025
+            },
+            "away_goals": {
+              "matches": 225,
+              "mae": 0.848083875393,
+              "poisson_deviance": 1.321094784423
+            },
+            "home_corners": {
+              "matches": 225,
+              "mae": 2.216253688367,
+              "poisson_deviance": 1.613429276493
+            },
+            "away_corners": {
+              "matches": 225,
+              "mae": 1.749152383404,
+              "poisson_deviance": 1.278612391822
+            },
+            "total_goals": {
+              "matches": 225,
+              "mae": 1.21002317364,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 225,
+              "mae": 2.653192082457,
+              "poisson_deviance": null
+            }
+          },
+          "xg": {
+            "home_goals": {
+              "matches": 225,
+              "mae": 0.886901626566,
+              "poisson_deviance": 1.083375874926
+            },
+            "away_goals": {
+              "matches": 225,
+              "mae": 0.847736813009,
+              "poisson_deviance": 1.322165116594
+            },
+            "home_corners": {
+              "matches": 225,
+              "mae": 2.235113144929,
+              "poisson_deviance": 1.605109547513
+            },
+            "away_corners": {
+              "matches": 225,
+              "mae": 1.760085667778,
+              "poisson_deviance": 1.290558836484
+            },
+            "total_goals": {
+              "matches": 225,
+              "mae": 1.212039105651,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 225,
+              "mae": 2.668482224627,
+              "poisson_deviance": null
+            }
+          },
+          "blend": {
+            "home_goals": {
+              "matches": 225,
+              "mae": 0.88386862974,
+              "poisson_deviance": 1.073625259358
+            },
+            "away_goals": {
+              "matches": 225,
+              "mae": 0.843959765413,
+              "poisson_deviance": 1.320253496324
+            },
+            "home_corners": {
+              "matches": 225,
+              "mae": 2.214926150567,
+              "poisson_deviance": 1.59796928526
+            },
+            "away_corners": {
+              "matches": 225,
+              "mae": 1.76616890237,
+              "poisson_deviance": 1.294471176436
+            },
+            "total_goals": {
+              "matches": 225,
+              "mae": 1.215658145811,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 225,
+              "mae": 2.656890107412,
+              "poisson_deviance": null
+            }
+          },
+          "baseline": {
+            "home_goals": {
+              "matches": 225,
+              "mae": 0.920136319942,
+              "poisson_deviance": 1.089638730288
+            },
+            "away_goals": {
+              "matches": 225,
+              "mae": 0.953422217331,
+              "poisson_deviance": 1.448443768873
+            },
+            "home_corners": {
+              "matches": 225,
+              "mae": 2.179016155312,
+              "poisson_deviance": 1.593810778969
+            },
+            "away_corners": {
+              "matches": 225,
+              "mae": 1.836511584391,
+              "poisson_deviance": 1.365139361282
+            },
+            "total_goals": {
+              "matches": 225,
+              "mae": 1.326189995837,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 225,
+              "mae": 2.708598769961,
+              "poisson_deviance": null
+            }
+          }
+        }
+      },
+      "194": {
+        "name": "National League",
+        "metrics": {
+          "form": {
+            "home_goals": {
+              "matches": 144,
+              "mae": 0.988797560835,
+              "poisson_deviance": 1.096151215351
+            },
+            "away_goals": {
+              "matches": 144,
+              "mae": 0.797033571245,
+              "poisson_deviance": 1.028472646783
+            },
+            "home_corners": {
+              "matches": 144,
+              "mae": 2.658831587386,
+              "poisson_deviance": 1.860006270522
+            },
+            "away_corners": {
+              "matches": 144,
+              "mae": 1.913220171228,
+              "poisson_deviance": 1.399605593249
+            },
+            "total_goals": {
+              "matches": 144,
+              "mae": 1.211234575242,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 144,
+              "mae": 2.861682376616,
+              "poisson_deviance": null
+            }
+          },
+          "catboost": {
+            "home_goals": {
+              "matches": 144,
+              "mae": 0.999315323365,
+              "poisson_deviance": 1.099038866332
+            },
+            "away_goals": {
+              "matches": 144,
+              "mae": 0.79841209544,
+              "poisson_deviance": 1.023052642707
+            },
+            "home_corners": {
+              "matches": 144,
+              "mae": 2.625209514585,
+              "poisson_deviance": 1.81751207604
+            },
+            "away_corners": {
+              "matches": 144,
+              "mae": 1.898112462094,
+              "poisson_deviance": 1.375794191249
+            },
+            "total_goals": {
+              "matches": 144,
+              "mae": 1.211435663609,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 144,
+              "mae": 2.819854188664,
+              "poisson_deviance": null
+            }
+          },
+          "shots": {
+            "home_goals": {
+              "matches": 144,
+              "mae": 0.96603850578,
+              "poisson_deviance": 1.073710535739
+            },
+            "away_goals": {
+              "matches": 144,
+              "mae": 0.794043566079,
+              "poisson_deviance": 1.015958036745
+            },
+            "home_corners": {
+              "matches": 144,
+              "mae": 2.621470066797,
+              "poisson_deviance": 1.825173487693
+            },
+            "away_corners": {
+              "matches": 144,
+              "mae": 1.909441974067,
+              "poisson_deviance": 1.404311458528
+            },
+            "total_goals": {
+              "matches": 144,
+              "mae": 1.198609489382,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 144,
+              "mae": 2.859053884903,
+              "poisson_deviance": null
+            }
+          },
+          "xg": {
+            "home_goals": {
+              "matches": 144,
+              "mae": 0.971796340553,
+              "poisson_deviance": 1.07606739528
+            },
+            "away_goals": {
+              "matches": 144,
+              "mae": 0.791003394085,
+              "poisson_deviance": 1.01292185451
+            },
+            "home_corners": {
+              "matches": 144,
+              "mae": 2.639342334013,
+              "poisson_deviance": 1.832061866364
+            },
+            "away_corners": {
+              "matches": 144,
+              "mae": 1.900278451099,
+              "poisson_deviance": 1.386616067922
+            },
+            "total_goals": {
+              "matches": 144,
+              "mae": 1.201051364,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 144,
+              "mae": 2.86796145793,
+              "poisson_deviance": null
+            }
+          },
+          "blend": {
+            "home_goals": {
+              "matches": 144,
+              "mae": 0.993818001965,
+              "poisson_deviance": 1.095502984043
+            },
+            "away_goals": {
+              "matches": 144,
+              "mae": 0.797661467735,
+              "poisson_deviance": 1.025169467407
+            },
+            "home_corners": {
+              "matches": 144,
+              "mae": 2.642005574941,
+              "poisson_deviance": 1.837522697218
+            },
+            "away_corners": {
+              "matches": 144,
+              "mae": 1.903860566125,
+              "poisson_deviance": 1.386728857355
+            },
+            "total_goals": {
+              "matches": 144,
+              "mae": 1.210749667729,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 144,
+              "mae": 2.839472556454,
+              "poisson_deviance": null
+            }
+          },
+          "baseline": {
+            "home_goals": {
+              "matches": 144,
+              "mae": 1.047305503096,
+              "poisson_deviance": 1.177505978648
+            },
+            "away_goals": {
+              "matches": 144,
+              "mae": 0.916548464831,
+              "poisson_deviance": 1.189871995171
+            },
+            "home_corners": {
+              "matches": 144,
+              "mae": 2.754017628722,
+              "poisson_deviance": 2.046161394885
+            },
+            "away_corners": {
+              "matches": 144,
+              "mae": 1.937287452394,
+              "poisson_deviance": 1.442607255692
+            },
+            "total_goals": {
+              "matches": 144,
+              "mae": 1.26761898207,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 144,
+              "mae": 2.986955143334,
+              "poisson_deviance": null
+            }
+          }
+        }
+      },
+      "224": {
+        "name": "LaLiga 2",
+        "metrics": {
+          "form": {
+            "home_goals": {
+              "matches": 134,
+              "mae": 0.950169553527,
+              "poisson_deviance": 1.159885344168
+            },
+            "away_goals": {
+              "matches": 134,
+              "mae": 0.857910019636,
+              "poisson_deviance": 1.299626915001
+            },
+            "home_corners": {
+              "matches": 134,
+              "mae": 2.527639715115,
+              "poisson_deviance": 1.978228489891
+            },
+            "away_corners": {
+              "matches": 134,
+              "mae": 1.885826605486,
+              "poisson_deviance": 1.47656044228
+            },
+            "total_goals": {
+              "matches": 134,
+              "mae": 1.459057786485,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 134,
+              "mae": 2.781931368773,
+              "poisson_deviance": null
+            }
+          },
+          "catboost": {
+            "home_goals": {
+              "matches": 134,
+              "mae": 0.97422782282,
+              "poisson_deviance": 1.202774703049
+            },
+            "away_goals": {
+              "matches": 134,
+              "mae": 0.860762884237,
+              "poisson_deviance": 1.302446354832
+            },
+            "home_corners": {
+              "matches": 134,
+              "mae": 2.533324196101,
+              "poisson_deviance": 1.988279240559
+            },
+            "away_corners": {
+              "matches": 134,
+              "mae": 1.869678008254,
+              "poisson_deviance": 1.457623298843
+            },
+            "total_goals": {
+              "matches": 134,
+              "mae": 1.471718113343,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 134,
+              "mae": 2.822046884677,
+              "poisson_deviance": null
+            }
+          },
+          "shots": {
+            "home_goals": {
+              "matches": 134,
+              "mae": 0.942341429371,
+              "poisson_deviance": 1.153864199956
+            },
+            "away_goals": {
+              "matches": 134,
+              "mae": 0.861704585157,
+              "poisson_deviance": 1.30536418153
+            },
+            "home_corners": {
+              "matches": 134,
+              "mae": 2.537559412872,
+              "poisson_deviance": 1.978906227863
+            },
+            "away_corners": {
+              "matches": 134,
+              "mae": 1.905999762652,
+              "poisson_deviance": 1.491708780192
+            },
+            "total_goals": {
+              "matches": 134,
+              "mae": 1.453441156899,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 134,
+              "mae": 2.776997343352,
+              "poisson_deviance": null
+            }
+          },
+          "xg": {
+            "home_goals": {
+              "matches": 134,
+              "mae": 0.948038665053,
+              "poisson_deviance": 1.166735211169
+            },
+            "away_goals": {
+              "matches": 134,
+              "mae": 0.859160842361,
+              "poisson_deviance": 1.30596205923
+            },
+            "home_corners": {
+              "matches": 134,
+              "mae": 2.514326743296,
+              "poisson_deviance": 1.960300676138
+            },
+            "away_corners": {
+              "matches": 134,
+              "mae": 1.885109396994,
+              "poisson_deviance": 1.474437194728
+            },
+            "total_goals": {
+              "matches": 134,
+              "mae": 1.461381468246,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 134,
+              "mae": 2.779111141298,
+              "poisson_deviance": null
+            }
+          },
+          "blend": {
+            "home_goals": {
+              "matches": 134,
+              "mae": 0.962014057002,
+              "poisson_deviance": 1.17995692057
+            },
+            "away_goals": {
+              "matches": 134,
+              "mae": 0.858945428125,
+              "poisson_deviance": 1.300480808346
+            },
+            "home_corners": {
+              "matches": 134,
+              "mae": 2.530450027747,
+              "poisson_deviance": 1.982484847986
+            },
+            "away_corners": {
+              "matches": 134,
+              "mae": 1.876597827208,
+              "poisson_deviance": 1.466420536819
+            },
+            "total_goals": {
+              "matches": 134,
+              "mae": 1.465387949914,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 134,
+              "mae": 2.801911171821,
+              "poisson_deviance": null
+            }
+          },
+          "baseline": {
+            "home_goals": {
+              "matches": 134,
+              "mae": 1.040392862144,
+              "poisson_deviance": 1.266631835044
+            },
+            "away_goals": {
+              "matches": 134,
+              "mae": 0.941647465608,
+              "poisson_deviance": 1.309795859777
+            },
+            "home_corners": {
+              "matches": 134,
+              "mae": 2.510982756552,
+              "poisson_deviance": 2.014064623645
+            },
+            "away_corners": {
+              "matches": 134,
+              "mae": 1.91490145497,
+              "poisson_deviance": 1.508956584655
+            },
+            "total_goals": {
+              "matches": 134,
+              "mae": 1.523018300302,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 134,
+              "mae": 2.808662990389,
+              "poisson_deviance": null
+            }
+          }
+        }
+      },
+      "1371": {
+        "name": "World Cup Qual. UEFA",
+        "metrics": {
+          "form": {
+            "home_goals": {
+              "matches": 128,
+              "mae": 1.200453288908,
+              "poisson_deviance": 1.473974785172
+            },
+            "away_goals": {
+              "matches": 128,
+              "mae": 0.998799175809,
+              "poisson_deviance": 1.339503001895
+            },
+            "home_corners": {
+              "matches": 128,
+              "mae": 2.148967328861,
+              "poisson_deviance": 1.578085085692
+            },
+            "away_corners": {
+              "matches": 128,
+              "mae": 2.032808658157,
+              "poisson_deviance": 1.711305132477
+            },
+            "total_goals": {
+              "matches": 128,
+              "mae": 1.554428985714,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 128,
+              "mae": 2.625604765111,
+              "poisson_deviance": null
+            }
+          },
+          "catboost": {
+            "home_goals": {
+              "matches": 128,
+              "mae": 1.221544818605,
+              "poisson_deviance": 1.512521258339
+            },
+            "away_goals": {
+              "matches": 128,
+              "mae": 1.013089960124,
+              "poisson_deviance": 1.359360513431
+            },
+            "home_corners": {
+              "matches": 128,
+              "mae": 2.154750611095,
+              "poisson_deviance": 1.587437134042
+            },
+            "away_corners": {
+              "matches": 128,
+              "mae": 2.018645434509,
+              "poisson_deviance": 1.707744496789
+            },
+            "total_goals": {
+              "matches": 128,
+              "mae": 1.572715136966,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 128,
+              "mae": 2.625847441513,
+              "poisson_deviance": null
+            }
+          },
+          "shots": {
+            "home_goals": {
+              "matches": 128,
+              "mae": 1.18125171081,
+              "poisson_deviance": 1.397193192763
+            },
+            "away_goals": {
+              "matches": 128,
+              "mae": 0.981918363804,
+              "poisson_deviance": 1.287140140322
+            },
+            "home_corners": {
+              "matches": 128,
+              "mae": 2.103999124233,
+              "poisson_deviance": 1.494749781248
+            },
+            "away_corners": {
+              "matches": 128,
+              "mae": 1.964845090497,
+              "poisson_deviance": 1.62895421985
+            },
+            "total_goals": {
+              "matches": 128,
+              "mae": 1.528864136196,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 128,
+              "mae": 2.625666298779,
+              "poisson_deviance": null
+            }
+          },
+          "xg": {
+            "home_goals": {
+              "matches": 128,
+              "mae": 1.181976798022,
+              "poisson_deviance": 1.401217039314
+            },
+            "away_goals": {
+              "matches": 128,
+              "mae": 0.974210992428,
+              "poisson_deviance": 1.272484930473
+            },
+            "home_corners": {
+              "matches": 128,
+              "mae": 2.137206729187,
+              "poisson_deviance": 1.520059182064
+            },
+            "away_corners": {
+              "matches": 128,
+              "mae": 1.972966223606,
+              "poisson_deviance": 1.635766261919
+            },
+            "total_goals": {
+              "matches": 128,
+              "mae": 1.528531411051,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 128,
+              "mae": 2.648030230085,
+              "poisson_deviance": null
+            }
+          },
+          "blend": {
+            "home_goals": {
+              "matches": 128,
+              "mae": 1.208878610293,
+              "poisson_deviance": 1.488947999382
+            },
+            "away_goals": {
+              "matches": 128,
+              "mae": 1.005402186736,
+              "poisson_deviance": 1.34730647891
+            },
+            "home_corners": {
+              "matches": 128,
+              "mae": 2.150267743096,
+              "poisson_deviance": 1.580078773056
+            },
+            "away_corners": {
+              "matches": 128,
+              "mae": 2.025672209136,
+              "poisson_deviance": 1.708170449159
+            },
+            "total_goals": {
+              "matches": 128,
+              "mae": 1.562570612021,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 128,
+              "mae": 2.624270697503,
+              "poisson_deviance": null
+            }
+          },
+          "baseline": {
+            "home_goals": {
+              "matches": 128,
+              "mae": 1.329982910983,
+              "poisson_deviance": 1.834902790309
+            },
+            "away_goals": {
+              "matches": 128,
+              "mae": 1.122898106489,
+              "poisson_deviance": 1.603227367128
+            },
+            "home_corners": {
+              "matches": 128,
+              "mae": 2.509406754491,
+              "poisson_deviance": 2.205452638036
+            },
+            "away_corners": {
+              "matches": 128,
+              "mae": 2.364543219226,
+              "poisson_deviance": 2.231631262265
+            },
+            "total_goals": {
+              "matches": 128,
+              "mae": 1.61317659421,
+              "poisson_deviance": null
+            },
+            "total_corners": {
+              "matches": 128,
+              "mae": 2.710258081574,
+              "poisson_deviance": null
+            }
+          }
+        }
+      }
+    },
+    "paired_vs_form": {
+      "catboost": {
+        "weeks": 13,
+        "metrics": {
+          "home_goals_mae": {
+            "delta": 0.004770755987269987,
+            "interval95": [
+              0.0022757767516416428,
+              0.007023113639688471
+            ]
+          },
+          "home_goals_deviance": {
+            "delta": 0.004480537245036318,
+            "interval95": [
+              -0.0004953643044628608,
+              0.008550608732451103
+            ]
+          },
+          "away_goals_mae": {
+            "delta": 0.0034415157960020594,
+            "interval95": [
+              0.002455849202715686,
+              0.004478421720679883
+            ]
+          },
+          "away_goals_deviance": {
+            "delta": 0.0016609682834260364,
+            "interval95": [
+              -0.0005527927144619057,
+              0.004300437438361871
+            ]
+          },
+          "home_corners_mae": {
+            "delta": -0.0019194366969677167,
+            "interval95": [
+              -0.0059743308259020385,
+              0.0028826459590288434
+            ]
+          },
+          "home_corners_deviance": {
+            "delta": -0.002490422367899364,
+            "interval95": [
+              -0.005679148177170651,
+              0.0016420277699894354
+            ]
+          },
+          "away_corners_mae": {
+            "delta": -0.003446878996308255,
+            "interval95": [
+              -0.006229407346821232,
+              0.0005729727650450756
+            ]
+          },
+          "away_corners_deviance": {
+            "delta": -0.0007856678849497012,
+            "interval95": [
+              -0.005138235293309724,
+              0.0048984998493316004
+            ]
+          },
+          "total_goals_mae": {
+            "delta": 8.010335263208144e-05,
+            "interval95": [
+              -0.0025005752157112727,
+              0.0024255069400422728
+            ]
+          },
+          "total_corners_mae": {
+            "delta": -0.003696490731037212,
+            "interval95": [
+              -0.007782621831431602,
+              0.000695274160742247
+            ]
+          }
+        }
+      },
+      "shots": {
+        "weeks": 13,
+        "metrics": {
+          "home_goals_mae": {
+            "delta": -0.0036801182329916147,
+            "interval95": [
+              -0.005731479393671354,
+              -0.0015046148375715321
+            ]
+          },
+          "home_goals_deviance": {
+            "delta": -0.007902221445431816,
+            "interval95": [
+              -0.011237371183916317,
+              -0.004944204821649683
+            ]
+          },
+          "away_goals_mae": {
+            "delta": -0.0002780391504825886,
+            "interval95": [
+              -0.0015759036691075402,
+              0.0009781026432333878
+            ]
+          },
+          "away_goals_deviance": {
+            "delta": -0.005866967064246702,
+            "interval95": [
+              -0.008314817073189849,
+              -0.0033056163479095874
+            ]
+          },
+          "home_corners_mae": {
+            "delta": -0.005090067061961344,
+            "interval95": [
+              -0.008628338430093708,
+              -0.0016194479987702265
+            ]
+          },
+          "home_corners_deviance": {
+            "delta": -0.007094692571629878,
+            "interval95": [
+              -0.011260612198024121,
+              -0.0033593508730891818
+            ]
+          },
+          "away_corners_mae": {
+            "delta": -0.0007266206636317126,
+            "interval95": [
+              -0.002984139930152094,
+              0.001967463358170171
+            ]
+          },
+          "away_corners_deviance": {
+            "delta": -0.0031306557232016843,
+            "interval95": [
+              -0.006380448771617493,
+              0.0004718902191206652
+            ]
+          },
+          "total_goals_mae": {
+            "delta": -0.00046086313905726776,
+            "interval95": [
+              -0.0019769244558720386,
+              0.0009177324703084709
+            ]
+          },
+          "total_corners_mae": {
+            "delta": 0.0017581937746233608,
+            "interval95": [
+              -0.0005259817332934488,
+              0.004461566048651304
+            ]
+          }
+        }
+      },
+      "xg": {
+        "weeks": 13,
+        "metrics": {
+          "home_goals_mae": {
+            "delta": -0.0031709396628236443,
+            "interval95": [
+              -0.0044007925187806276,
+              -0.0018793923889691008
+            ]
+          },
+          "home_goals_deviance": {
+            "delta": -0.005000880891491846,
+            "interval95": [
+              -0.007019123729721026,
+              -0.0029770096452932733
+            ]
+          },
+          "away_goals_mae": {
+            "delta": -0.0018772128966712681,
+            "interval95": [
+              -0.0028580159102245947,
+              -0.0009625258190522709
+            ]
+          },
+          "away_goals_deviance": {
+            "delta": -0.004925265250625988,
+            "interval95": [
+              -0.006892651482113681,
+              -0.0027271332037292766
+            ]
+          },
+          "home_corners_mae": {
+            "delta": -0.0025472710454299335,
+            "interval95": [
+              -0.005182514070745252,
+              -0.00013594674236451206
+            ]
+          },
+          "home_corners_deviance": {
+            "delta": -0.005074344986956768,
+            "interval95": [
+              -0.0082152735535618,
+              -0.0017917411191529372
+            ]
+          },
+          "away_corners_mae": {
+            "delta": -0.0036126812387919298,
+            "interval95": [
+              -0.005319234726599613,
+              -0.0020264836577585186
+            ]
+          },
+          "away_corners_deviance": {
+            "delta": -0.003610380718949355,
+            "interval95": [
+              -0.00516835626120654,
+              -0.002177868376984768
+            ]
+          },
+          "total_goals_mae": {
+            "delta": -0.0007861231150984987,
+            "interval95": [
+              -0.0019418738414475748,
+              0.00026018124797985676
+            ]
+          },
+          "total_corners_mae": {
+            "delta": 0.001507033860336086,
+            "interval95": [
+              0.0001092204948345275,
+              0.00291531505771594
+            ]
+          }
+        }
+      },
+      "blend": {
+        "weeks": 13,
+        "metrics": {
+          "home_goals_mae": {
+            "delta": 0.0014709909119498,
+            "interval95": [
+              0.00024838942844766603,
+              0.0025995417301549672
+            ]
+          },
+          "home_goals_deviance": {
+            "delta": -0.00010072115854563818,
+            "interval95": [
+              -0.0025729741739604984,
+              0.0019160237362137505
+            ]
+          },
+          "away_goals_mae": {
+            "delta": 0.0010312450098461023,
+            "interval95": [
+              0.0004574970993965289,
+              0.0016430809674385215
+            ]
+          },
+          "away_goals_deviance": {
+            "delta": -0.00048443213959399226,
+            "interval95": [
+              -0.0016427132699784947,
+              0.0008607305553163201
+            ]
+          },
+          "home_corners_mae": {
+            "delta": -0.0025294545845243777,
+            "interval95": [
+              -0.004783535071773694,
+              -1.9304605143558995e-05
+            ]
+          },
+          "home_corners_deviance": {
+            "delta": -0.0031786141656919005,
+            "interval95": [
+              -0.0048059114159422845,
+              -0.0010780848544275242
+            ]
+          },
+          "away_corners_mae": {
+            "delta": -0.00268424230539497,
+            "interval95": [
+              -0.0040401068245242075,
+              -0.0007383711044268976
+            ]
+          },
+          "away_corners_deviance": {
+            "delta": -0.0019486029232338201,
+            "interval95": [
+              -0.0040506112121231515,
+              0.0007737411501584504
+            ]
+          },
+          "total_goals_mae": {
+            "delta": -0.0012875233571646633,
+            "interval95": [
+              -0.002478125109171757,
+              -0.00021218200005362382
+            ]
+          },
+          "total_corners_mae": {
+            "delta": -0.0031355225634689056,
+            "interval95": [
+              -0.005105726734712952,
+              -0.0010154980743573134
+            ]
+          }
+        }
+      }
+    },
+    "relative_to_baseline_percent": {
+      "form": {
+        "home_goals": {
+          "mae": -6.8678608946735835,
+          "poisson_deviance": -8.028700082344752
+        },
+        "away_goals": {
+          "mae": -6.497243035385603,
+          "poisson_deviance": -7.344014257506659
+        },
+        "home_corners": {
+          "mae": -3.959249840868717,
+          "poisson_deviance": -7.530258949684388
+        },
+        "away_corners": {
+          "mae": -4.463100936554431,
+          "poisson_deviance": -7.746233363521138
+        },
+        "total_goals": {
+          "mae": -3.0713839635381213
+        },
+        "total_corners": {
+          "mae": -1.7020956963899714
+        }
+      },
+      "catboost": {
+        "home_goals": {
+          "mae": -6.411417068943015,
+          "poisson_deviance": -7.67219989657264
+        },
+        "away_goals": {
+          "mae": -6.135024252296195,
+          "poisson_deviance": -7.215381665224429
+        },
+        "home_corners": {
+          "mae": -4.044812290196431,
+          "poisson_deviance": -7.680220516823444
+        },
+        "away_corners": {
+          "mae": -4.6297077456222135,
+          "poisson_deviance": -7.793748987281135
+        },
+        "total_goals": {
+          "mae": -3.0655491531336176
+        },
+        "total_corners": {
+          "mae": -1.8386196161374824
+        }
+      },
+      "shots": {
+        "home_goals": {
+          "mae": -7.219957553910938,
+          "poisson_deviance": -8.657451336739197
+        },
+        "away_goals": {
+          "mae": -6.526506595077375,
+          "poisson_deviance": -7.798377648756539
+        },
+        "home_corners": {
+          "mae": -4.186149016938323,
+          "poisson_deviance": -7.957468097071452
+        },
+        "away_corners": {
+          "mae": -4.49822254956641,
+          "poisson_deviance": -7.935569165959
+        },
+        "total_goals": {
+          "mae": -3.1049537077667
+        },
+        "total_corners": {
+          "mae": -1.6371596467228855
+        }
+      },
+      "xg": {
+        "home_goals": {
+          "mae": -7.171241707719711,
+          "poisson_deviance": -8.426602134973638
+        },
+        "away_goals": {
+          "mae": -6.6948192812774305,
+          "poisson_deviance": -7.725448173426663
+        },
+        "home_corners": {
+          "mae": -4.072799170238328,
+          "poisson_deviance": -7.83581223102029
+        },
+        "away_corners": {
+          "mae": -4.637721888996527,
+          "poisson_deviance": -7.964581975128615
+        },
+        "total_goals": {
+          "mae": -3.1286459783739895
+        },
+        "total_corners": {
+          "mae": -1.6464358328242445
+        }
+      },
+      "blend": {
+        "home_goals": {
+          "mae": -6.727123300636695,
+          "poisson_deviance": -8.036714101551546
+        },
+        "away_goals": {
+          "mae": -6.388704724255034,
+          "poisson_deviance": -7.3815307847183265
+        },
+        "home_corners": {
+          "mae": -4.072004968458243,
+          "poisson_deviance": -7.721660202656022
+        },
+        "away_corners": {
+          "mae": -4.592845277959112,
+          "poisson_deviance": -7.864080974597787
+        },
+        "total_goals": {
+          "mae": -3.165168486805925
+        },
+        "total_corners": {
+          "mae": -1.8179011621805574
+        }
+      }
+    }
+  }
+}
