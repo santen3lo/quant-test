@@ -9,6 +9,7 @@
 - [Результаты третьего этапа](docs/DAY_3_RU.md) содержат сравнение моделей и проверку выгрузки.
 - [Результаты четвёртого этапа](docs/DAY_4_RU.md) описывают вклад ударов, xG и событий Feed 1.
 - [Результаты пятого этапа](docs/DAY_5_RU.md) фиксируют выбор модели и отложенную оценку января и февраля 2026.
+- [Результаты шестого этапа](docs/DAY_6_RU.md) содержат проверку чистого запуска и замеры ресурсов.
 
 ## Устройство проекта
 
@@ -57,4 +58,10 @@ python -m unittest discover -s tests
 
 ```sh
 OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 python -m football_forecast.compare_models
+```
+
+Для генерального прогона на архиве запустите скрипт из активированного окружения. Он создаёт временные копии данных, выполняет ноутбук трижды с чистым ядром и печатает результаты проверок и замеры в JSON.
+
+```sh
+OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 python scripts/rehearse_submission.py
 ```

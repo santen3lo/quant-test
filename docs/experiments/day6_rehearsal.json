@@ -1,0 +1,151 @@
+{
+  "python": "3.14.0",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "logical_cpu": 12,
+  "physical_cpu": 12,
+  "physical_ram_gib": 24.0,
+  "thread_env": {
+    "OMP_NUM_THREADS": "2",
+    "OPENBLAS_NUM_THREADS": "2",
+    "VECLIB_MAXIMUM_THREADS": "2"
+  },
+  "runs": {
+    "full": {
+      "seconds": 44.31,
+      "peak_tree_rss_mib": 2644.9,
+      "rows": 8248
+    },
+    "prefix": {
+      "seconds": 42.63,
+      "peak_tree_rss_mib": 2636.6,
+      "rows": 4569
+    },
+    "history_only": {
+      "seconds": 21.24,
+      "peak_tree_rss_mib": 2177.8
+    }
+  },
+  "feed_preparation": {
+    "partitions": {
+      "feed1_events.parquet": {
+        "data": 205116346,
+        "data/spring": 28203662
+      },
+      "feed2_events.parquet": {
+        "data": 60454969,
+        "data/spring": 21329045
+      },
+      "feed3_events.parquet": {
+        "data": 7774898,
+        "data/spring": 5540203
+      }
+    },
+    "seconds": 96.49
+  },
+  "prefix_max_abs_difference": 2.6645352591003757e-15,
+  "unseen_match_id": 304331,
+  "side_checks": [
+    {
+      "match_id": 276837,
+      "kickoff_utc": "2026-03-01T01:00:00+00:00",
+      "home": {
+        "team_id": 7959,
+        "recent_match_ids": [
+          260859,
+          262695,
+          264700,
+          269054,
+          275122
+        ],
+        "goals_for_mean_5": 1.6,
+        "predictions": {
+          "home_goals": 1.352650873323514,
+          "home_corners": 4.75002578323458
+        }
+      },
+      "away": {
+        "team_id": 1200,
+        "recent_match_ids": [
+          261095,
+          262682,
+          266920,
+          269014,
+          275122
+        ],
+        "goals_for_mean_5": 1.8,
+        "predictions": {
+          "away_goals": 1.1801551561248083,
+          "away_corners": 4.324234346318747
+        }
+      }
+    },
+    {
+      "match_id": 290971,
+      "kickoff_utc": "2026-04-25T11:30:00+00:00",
+      "home": {
+        "team_id": 1444,
+        "recent_match_ids": [
+          276338,
+          278681,
+          280821,
+          281884,
+          288425
+        ],
+        "goals_for_mean_5": 1.6,
+        "predictions": {
+          "home_goals": 1.3839494424348777,
+          "home_corners": 4.420613060280802
+        }
+      },
+      "away": {
+        "team_id": 1163,
+        "recent_match_ids": [
+          273955,
+          275422,
+          280820,
+          281880,
+          287397
+        ],
+        "goals_for_mean_5": 1.6,
+        "predictions": {
+          "away_goals": 2.326113319332656,
+          "away_corners": 5.585515315146443
+        }
+      }
+    },
+    {
+      "match_id": 304330,
+      "kickoff_utc": "2026-05-29T23:30:00+00:00",
+      "home": {
+        "team_id": 1860,
+        "recent_match_ids": [
+          297467,
+          298863,
+          299908,
+          300413,
+          302647
+        ],
+        "goals_for_mean_5": 0.6,
+        "predictions": {
+          "home_goals": 1.1002111072569838,
+          "home_corners": 4.45390045466522
+        }
+      },
+      "away": {
+        "team_id": 7590,
+        "recent_match_ids": [
+          294203,
+          296104,
+          299601,
+          300169,
+          302854
+        ],
+        "goals_for_mean_5": 1.2,
+        "predictions": {
+          "away_goals": 1.0107962947848772,
+          "away_corners": 3.987460119407783
+        }
+      }
+    }
+  ]
+}
