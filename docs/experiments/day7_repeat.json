@@ -1,0 +1,29 @@
+{
+  "python": "3.14.0",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "logical_cpu": 12,
+  "physical_cpu": 12,
+  "physical_ram_gib": 24.0,
+  "thread_env": {
+    "OMP_NUM_THREADS": "2",
+    "OPENBLAS_NUM_THREADS": "2",
+    "VECLIB_MAXIMUM_THREADS": "2"
+  },
+  "runs": {
+    "full": {
+      "seconds": 43.65,
+      "peak_tree_rss_mib": 2661.3,
+      "rows": 8248
+    },
+    "repeat": {
+      "seconds": 42.91,
+      "peak_tree_rss_mib": 2665.4,
+      "rows": 8248
+    }
+  },
+  "exact_forecast_match": true,
+  "parquet_sha256": {
+    "full": "480e79fe6c0f7f1ab9c2e3c90eacf35c107aad8ddff8eeffa837fcf2b0622d09",
+    "repeat": "480e79fe6c0f7f1ab9c2e3c90eacf35c107aad8ddff8eeffa837fcf2b0622d09"
+  }
+}

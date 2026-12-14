@@ -1,5 +1,6 @@
 /data/
 /take_home_v7.tar
+/dist/
 *.parquet
 .venv/
 __pycache__/

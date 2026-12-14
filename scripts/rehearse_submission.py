@@ -1,6 +1,7 @@
 """Rehearse submission from a clean working directory with archived, shifted fixtures."""
 
 import argparse
+import hashlib
 import json
 import os
 import platform
@@ -151,7 +152,7 @@ def check_sides(fixtures, combined, predictions):
     return checks
 
 
-def rehearse(work, source):
+def rehearse(work, source, submission=ROOT, *, repeat=False):
     original = {name: read_matches(source / f"{name}.parquet") for name in MATCH_TABLES}
     history = {name: frame.loc[frame["kickoff_utc"].lt(SOURCE_START)].assign(
         kickoff_utc=lambda rows: rows["kickoff_utc"] + SHIFT) for name, frame in original.items()}
@@ -175,16 +176,22 @@ def rehearse(work, source):
         "thread_env": {key: os.getenv(key) for key in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "VECLIB_MAXIMUM_THREADS")},
         "runs": {},
     }
-    for name, inputs in (("full", spring), ("prefix", prefix), ("history_only", None)):
+    scenarios = (("full", spring), ("repeat", spring)) if repeat else (
+        ("full", spring), ("prefix", prefix), ("history_only", None)
+    )
+    for name, inputs in scenarios:
         directory = work / name
         directory.mkdir()
-        shutil.copy2(ROOT / "take_home.ipynb", directory)
-        shutil.copytree(ROOT / "football_forecast", directory / "football_forecast",
+        shutil.copy2(submission / "take_home.ipynb", directory)
+        shutil.copytree(submission / "football_forecast", directory / "football_forecast",
                         ignore=shutil.ignore_patterns("__pycache__"))
-        save_match_tables(directory / "data", history)
-        if inputs is not None:
-            save_match_tables(directory / "data/spring", inputs)
-        if name == "full":
+        if name == "repeat":
+            shutil.copytree(work / "full" / "data", directory / "data", copy_function=os.link)
+        else:
+            save_match_tables(directory / "data", history)
+            if inputs is not None:
+                save_match_tables(directory / "data/spring", inputs)
+        if name == "full" and not repeat:
             report["feed_preparation"] = partition_feeds(
                 source, directory, history["open_matches"]["match_id"], spring["open_matches"]["match_id"]
             )
@@ -196,6 +203,15 @@ def rehearse(work, source):
             checked = checked_output(directory, inputs["core_matches"]["match_id"])
             report["runs"][name]["rows"] = len(checked)
     full = checked_output(work / "full", spring["core_matches"]["match_id"])
+    if repeat:
+        repeated = checked_output(work / "repeat", spring["core_matches"]["match_id"])
+        pd.testing.assert_frame_equal(full, repeated, check_exact=True)
+        report["exact_forecast_match"] = True
+        report["parquet_sha256"] = {
+            name: hashlib.sha256((work / name / OUTPUT).read_bytes()).hexdigest()
+            for name in ("full", "repeat")
+        }
+        return report
     prefix_output = checked_output(work / "prefix", prefix["core_matches"]["match_id"])
     common = full.loc[prefix_output.index]
     np.testing.assert_allclose(common, prefix_output, rtol=0, atol=1e-12)
@@ -210,9 +226,13 @@ def rehearse(work, source):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data-dir", type=Path, default=ROOT / "data")
+    parser.add_argument("--submission-dir", type=Path, default=ROOT)
+    parser.add_argument("--repeat", action="store_true", help="Compare two clean runs with identical match tables")
     args = parser.parse_args()
     with tempfile.TemporaryDirectory(prefix="quant-rehearsal-") as directory:
-        report = rehearse(Path(directory), historical_directory(args.data_dir))
+        report = rehearse(
+            Path(directory), historical_directory(args.data_dir), args.submission_dir, repeat=args.repeat,
+        )
     print(json.dumps(report, indent=2, allow_nan=False))
 
 
