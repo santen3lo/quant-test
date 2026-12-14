@@ -8,6 +8,8 @@ TEAM_STATS = ("goals_for", "goals_against", "corners_for", "corners_against")
 def outcome_availability(
     matches: pd.DataFrame, result_delay: pd.Timedelta = RESULT_DELAY
 ) -> pd.Series:
+    if pd.isna(result_delay) or result_delay < pd.Timedelta(0):
+        raise ValueError("Result delay must be nonnegative and defined")
     return matches["kickoff_utc"] + result_delay
 
 

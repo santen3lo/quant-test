@@ -11,13 +11,13 @@
   },
   "runs": {
     "full": {
-      "seconds": 43.65,
-      "peak_tree_rss_mib": 2661.3,
+      "seconds": 42.77,
+      "peak_tree_rss_mib": 2650.4,
       "rows": 8248
     },
     "repeat": {
-      "seconds": 42.91,
-      "peak_tree_rss_mib": 2665.4,
+      "seconds": 43.11,
+      "peak_tree_rss_mib": 2749.4,
       "rows": 8248
     }
   },

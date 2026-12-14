@@ -4,11 +4,23 @@ from pathlib import Path
 
 import pandas as pd
 
+from football_forecast.compare_feed1 import candidate_codes
 from football_forecast.feed1 import clock_checked_counts, read_event_counts
 from football_forecast.match_statistics import historical_stat_features
 
 
 class HistoricalStatisticsTests(unittest.TestCase):
+    def test_feed_candidates_are_ranked_within_each_side(self):
+        discovery = pd.DataFrame({
+            "side": ["away"] * 4 + ["home"] * 4,
+            "code": ["a", "b", "c", "d"] * 2,
+            "mae_positive": [1, 2, 3, 4, 8, 7, 6, 5],
+            "mae": [0.1] * 8,
+        })
+        top = candidate_codes(discovery).groupby("side")["code"].agg(list)
+        self.assertEqual(top["away"], ["a", "b", "c"])
+        self.assertEqual(top["home"], ["d", "c", "b"])
+
     def test_features_use_only_available_regular_time_statistics(self):
         history = pd.DataFrame({
             "match_id": [1, 2, 3, 4, 5],

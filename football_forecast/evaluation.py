@@ -1,19 +1,12 @@
 import pandas as pd
 from sklearn.metrics import mean_absolute_error, mean_poisson_deviance
 
-from .data import PREDICTION_COLUMNS, TARGET_COLUMNS
+from .data import PREDICTION_COLUMNS, TARGET_COLUMNS, aligned_predictions
 
 
 def score_predictions(fixtures: pd.DataFrame, predictions: pd.DataFrame) -> pd.DataFrame:
     actuals = fixtures.set_index("match_id")[list(TARGET_COLUMNS)]
-    if (
-        not actuals.index.is_unique
-        or not predictions.index.is_unique
-        or len(predictions) != len(actuals)
-        or not actuals.index.isin(predictions.index).all()
-    ):
-        raise ValueError("Evaluation requires a prediction for each fixture")
-    predictions = predictions.reindex(actuals.index)
+    predictions = aligned_predictions(fixtures, predictions)
     scores = {}
     for target, output in zip(TARGET_COLUMNS, PREDICTION_COLUMNS):
         observed = actuals[target].notna()
@@ -44,8 +37,8 @@ def forecast_diagnostics(
     fixtures: pd.DataFrame, predictions: pd.DataFrame, features: pd.DataFrame
 ) -> tuple[pd.DataFrame, pd.DataFrame]:
     """Summarize calibration and absolute errors by competition and available history."""
+    predictions = aligned_predictions(fixtures, predictions)
     fixtures = fixtures.set_index("match_id")
-    predictions = predictions.loc[fixtures.index]
     features = features.loc[fixtures.index]
     means = {}
     groups = []

@@ -15,6 +15,14 @@ from .team_form import team_form_features
 from .validation import WINDOWS, training_ids, validation_fixtures
 
 
+def candidate_codes(discovery: pd.DataFrame) -> pd.DataFrame:
+    """Keep up to three candidates per side for one metric, using discovery only."""
+    return (
+        discovery.sort_values(["mae_positive", "mae", "code"])
+        .groupby("side").head(3)[["side", "code"]]
+    )
+
+
 def main() -> None:
     directory = historical_directory(Path("data"))
     file = directory / "feed1_events.parquet"
@@ -38,12 +46,12 @@ def main() -> None:
             "with_both_sides": int(matches["match_id"].isin(covered).sum()),
         }
     for metric, frame in ranked["discovery"].groupby("metric"):
-        top = frame.groupby("code")[["mae_positive", "mae"]].mean().sort_values(
-            ["mae_positive", "mae"]
-        ).head(3).index
+        top = candidate_codes(frame)
         report["candidates"][metric] = {
-            split: json.loads(rows.loc[rows["metric"].eq(metric) & rows["code"].isin(top)]
-                              .to_json(orient="records"))
+            split: json.loads(
+                top.merge(rows.loc[rows["metric"].eq(metric)], on=["side", "code"], validate="1:1")
+                .to_json(orient="records")
+            )
             for split, rows in ranked.items()
         }
 

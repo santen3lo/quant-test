@@ -20,19 +20,18 @@ def historical_directory(data_dir: Path) -> Path:
 
 
 def read_matches(path: Path) -> pd.DataFrame:
-    """Читаем parquet по указанному пути, проверяем уникальность id, проверяем,
-        что есть все колнки, преобразуем формат времени и возврашаем pd с матчами"""
+    """Проверяем идентификаторы матчей и команд и приводим время начала к UTC."""
     matches = pd.read_parquet(path)
     missing = set(MATCH_COLUMNS) - set(matches.columns)
     if missing:
         raise ValueError(f"{path}: missing columns {sorted(missing)}")
+    matches["kickoff_utc"] = pd.to_datetime(
+        matches["kickoff_utc"], utc=True
+    ).astype("datetime64[ns, UTC]")
     if matches[list(MATCH_COLUMNS)].isna().any().any():
         raise ValueError(f"{path}: missing match ID, team ID or kickoff")
     if not matches["match_id"].is_unique:
         raise ValueError(f"{path}: duplicate match IDs")
-    matches["kickoff_utc"] = pd.to_datetime(
-        matches["kickoff_utc"], utc=True
-    ).astype("datetime64[ns, UTC]")
     return matches
 
 
@@ -54,20 +53,30 @@ def validate_historical_matches(core: pd.DataFrame, history: pd.DataFrame) -> No
         raise ValueError("Core and open matches disagree on shared fields") from error
 
 
-def write_predictions(
-    path: Path, fixtures: pd.DataFrame, predictions: pd.DataFrame
-) -> None:
-    """Проверяем что прогнозы соответствуют формату"""
+def aligned_predictions(
+    fixtures: pd.DataFrame, predictions: pd.DataFrame
+) -> pd.DataFrame:
+    """Validate all forecasts, including fixtures without known results."""
     match_ids = pd.Index(fixtures["match_id"], name="match_id")
     if (
-        not match_ids.is_unique
+        match_ids.hasnans
+        or not match_ids.is_unique
         or not predictions.index.is_unique
         or len(predictions) != len(match_ids)
         or not match_ids.isin(predictions.index).all()
     ):
         raise ValueError("Predictions must contain exactly one row per requested match")
+    if not predictions.columns.is_unique or not set(PREDICTION_COLUMNS) <= set(predictions):
+        raise ValueError("Expected four distinct forecast columns")
     output = predictions.reindex(match_ids).loc[:, list(PREDICTION_COLUMNS)]
-    values = output.to_numpy()
+    values = output.to_numpy(dtype=float, na_value=np.nan)
     if not np.isfinite(values).all() or (values <= 0).any():
         raise ValueError("Predictions must be finite and strictly positive")
+    return output.astype(float)
+
+
+def write_predictions(
+    path: Path, fixtures: pd.DataFrame, predictions: pd.DataFrame
+) -> None:
+    output = aligned_predictions(fixtures, predictions)
     output.reset_index().to_parquet(path, index=False)

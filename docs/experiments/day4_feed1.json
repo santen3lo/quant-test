@@ -15,30 +15,7 @@
     "corners": {
       "discovery": [
         {
-          "code": "event114",
-          "mae": 0.0281736825,
-          "mae_positive": 0.0287162162,
-          "exact": 0.9728206828,
-          "nonzero_rate": 0.9807756049,
-          "correlation": 0.9981755569,
-          "metric": "corners",
-          "side": "home",
-          "matches": 3017,
-          "positive_matches": 2960
-        },
-        {
-          "code": "event1",
-          "mae": 1.4643685781,
-          "mae_positive": 1.4821551132,
-          "exact": 0.4308916142,
-          "nonzero_rate": 0.9814385151,
-          "correlation": 0.8134731967,
-          "metric": "corners",
           "side": "away",
-          "matches": 3017,
-          "positive_matches": 2914
-        },
-        {
           "code": "event64",
           "mae": 0.0241962214,
           "mae_positive": 0.0250514756,
@@ -46,37 +23,73 @@
           "nonzero_rate": 0.9655286709,
           "correlation": 0.9978161439,
           "metric": "corners",
-          "side": "away",
           "matches": 3017,
           "positive_matches": 2914
+        },
+        {
+          "side": "home",
+          "code": "event114",
+          "mae": 0.0281736825,
+          "mae_positive": 0.0287162162,
+          "exact": 0.9728206828,
+          "nonzero_rate": 0.9807756049,
+          "correlation": 0.9981755569,
+          "metric": "corners",
+          "matches": 3017,
+          "positive_matches": 2960
+        },
+        {
+          "side": "away",
+          "code": "event1",
+          "mae": 1.4643685781,
+          "mae_positive": 1.4821551132,
+          "exact": 0.4308916142,
+          "nonzero_rate": 0.9814385151,
+          "correlation": 0.8134731967,
+          "metric": "corners",
+          "matches": 3017,
+          "positive_matches": 2914
+        },
+        {
+          "side": "home",
+          "code": "event52",
+          "mae": 1.6987073252,
+          "mae_positive": 1.7097972973,
+          "exact": 0.3854822672,
+          "nonzero_rate": 0.9910507126,
+          "correlation": 0.8122584204,
+          "metric": "corners",
+          "matches": 3017,
+          "positive_matches": 2960
+        },
+        {
+          "side": "away",
+          "code": "event13",
+          "mae": 2.2373218429,
+          "mae_positive": 2.2237474262,
+          "exact": 0.1382167716,
+          "nonzero_rate": 0.9671859463,
+          "correlation": 0.3273532028,
+          "metric": "corners",
+          "matches": 3017,
+          "positive_matches": 2914
+        },
+        {
+          "side": "home",
+          "code": "event27",
+          "mae": 2.4249254226,
+          "mae_positive": 2.4138513514,
+          "exact": 0.1309247597,
+          "nonzero_rate": 0.9804441498,
+          "correlation": 0.3528489208,
+          "metric": "corners",
+          "matches": 3017,
+          "positive_matches": 2960
         }
       ],
       "confirmation": [
         {
-          "code": "event114",
-          "mae": 0.0296127563,
-          "mae_positive": 0.0303131246,
-          "exact": 0.9726651481,
-          "nonzero_rate": 0.9768955418,
-          "correlation": 0.997986872,
-          "metric": "corners",
-          "side": "home",
-          "matches": 3073,
-          "positive_matches": 3002
-        },
-        {
-          "code": "event1",
-          "mae": 1.4757565897,
-          "mae_positive": 1.4962812711,
-          "exact": 0.4380084608,
-          "nonzero_rate": 0.9804751058,
-          "correlation": 0.8168814589,
-          "metric": "corners",
           "side": "away",
-          "matches": 3073,
-          "positive_matches": 2958
-        },
-        {
           "code": "event64",
           "mae": 0.0240807029,
           "mae_positive": 0.0250169033,
@@ -84,15 +97,75 @@
           "nonzero_rate": 0.9612756264,
           "correlation": 0.9981409611,
           "metric": "corners",
-          "side": "away",
           "matches": 3073,
           "positive_matches": 2958
+        },
+        {
+          "side": "home",
+          "code": "event114",
+          "mae": 0.0296127563,
+          "mae_positive": 0.0303131246,
+          "exact": 0.9726651481,
+          "nonzero_rate": 0.9768955418,
+          "correlation": 0.997986872,
+          "metric": "corners",
+          "matches": 3073,
+          "positive_matches": 3002
+        },
+        {
+          "side": "away",
+          "code": "event1",
+          "mae": 1.4757565897,
+          "mae_positive": 1.4962812711,
+          "exact": 0.4380084608,
+          "nonzero_rate": 0.9804751058,
+          "correlation": 0.8168814589,
+          "metric": "corners",
+          "matches": 3073,
+          "positive_matches": 2958
+        },
+        {
+          "side": "home",
+          "code": "event52",
+          "mae": 1.66091767,
+          "mae_positive": 1.6742171885,
+          "exact": 0.4048161406,
+          "nonzero_rate": 0.989912138,
+          "correlation": 0.8204910354,
+          "metric": "corners",
+          "matches": 3073,
+          "positive_matches": 3002
+        },
+        {
+          "side": "away",
+          "code": "event13",
+          "mae": 2.1936218679,
+          "mae_positive": 2.1913455037,
+          "exact": 0.1591278881,
+          "nonzero_rate": 0.9690855841,
+          "correlation": 0.3431305467,
+          "metric": "corners",
+          "matches": 3073,
+          "positive_matches": 2958
+        },
+        {
+          "side": "home",
+          "code": "event27",
+          "mae": 2.4197852262,
+          "mae_positive": 2.4120586276,
+          "exact": 0.1399284087,
+          "nonzero_rate": 0.9778717865,
+          "correlation": 0.3327664519,
+          "metric": "corners",
+          "matches": 3073,
+          "positive_matches": 3002
         }
       ]
     },
     "goals": {
       "discovery": [
         {
+          "side": "home",
           "code": "event155",
           "mae": 0.0056347365,
           "mae_positive": 0.0070609003,
@@ -100,23 +173,11 @@
           "nonzero_rate": 0.7497514087,
           "correlation": 0.9966590893,
           "metric": "goals",
-          "side": "home",
           "matches": 3017,
           "positive_matches": 2266
         },
         {
-          "code": "event79",
-          "mae": 0.1146834604,
-          "mae_positive": 0.1319721116,
-          "exact": 0.8965860126,
-          "nonzero_rate": 0.6900894929,
-          "correlation": 0.9549025705,
-          "metric": "goals",
           "side": "away",
-          "matches": 3017,
-          "positive_matches": 2008
-        },
-        {
           "code": "event21",
           "mae": 0.0049718263,
           "mae_positive": 0.0074701195,
@@ -124,13 +185,61 @@
           "nonzero_rate": 0.664235996,
           "correlation": 0.9967743711,
           "metric": "goals",
-          "side": "away",
           "matches": 3017,
           "positive_matches": 2008
+        },
+        {
+          "side": "away",
+          "code": "event79",
+          "mae": 0.1146834604,
+          "mae_positive": 0.1319721116,
+          "exact": 0.8965860126,
+          "nonzero_rate": 0.6900894929,
+          "correlation": 0.9549025705,
+          "metric": "goals",
+          "matches": 3017,
+          "positive_matches": 2008
+        },
+        {
+          "side": "home",
+          "code": "event39",
+          "mae": 0.1312562148,
+          "mae_positive": 0.1403353928,
+          "exact": 0.8816705336,
+          "nonzero_rate": 0.7742790852,
+          "correlation": 0.9617813747,
+          "metric": "goals",
+          "matches": 3017,
+          "positive_matches": 2266
+        },
+        {
+          "side": "away",
+          "code": "event164",
+          "mae": 0.9708319523,
+          "mae_positive": 1.1912350598,
+          "exact": 0.3374212794,
+          "nonzero_rate": 0.5266821346,
+          "correlation": 0.0206241906,
+          "metric": "goals",
+          "matches": 3017,
+          "positive_matches": 2008
+        },
+        {
+          "side": "home",
+          "code": "event86",
+          "mae": 1.3145508784,
+          "mae_positive": 1.3561341571,
+          "exact": 0.2661584355,
+          "nonzero_rate": 0.6622472655,
+          "correlation": -0.0420549099,
+          "metric": "goals",
+          "matches": 3017,
+          "positive_matches": 2266
         }
       ],
       "confirmation": [
         {
+          "side": "home",
           "code": "event155",
           "mae": 0.0061828832,
           "mae_positive": 0.0057268722,
@@ -138,11 +247,11 @@
           "nonzero_rate": 0.7399934917,
           "correlation": 0.9968942851,
           "metric": "goals",
-          "side": "home",
           "matches": 3073,
           "positive_matches": 2270
         },
         {
+          "side": "away",
           "code": "event21",
           "mae": 0.0048812236,
           "mae_positive": 0.0052884615,
@@ -150,11 +259,11 @@
           "nonzero_rate": 0.6768630003,
           "correlation": 0.9967239692,
           "metric": "goals",
-          "side": "away",
           "matches": 3073,
           "positive_matches": 2080
         },
         {
+          "side": "away",
           "code": "event79",
           "mae": 0.1086885779,
           "mae_positive": 0.1182692308,
@@ -162,15 +271,51 @@
           "nonzero_rate": 0.7012691181,
           "correlation": 0.9600313334,
           "metric": "goals",
-          "side": "away",
           "matches": 3073,
           "positive_matches": 2080
+        },
+        {
+          "side": "home",
+          "code": "event39",
+          "mae": 0.1496908558,
+          "mae_positive": 0.1519823789,
+          "exact": 0.8662544745,
+          "nonzero_rate": 0.7735112268,
+          "correlation": 0.9562644625,
+          "metric": "goals",
+          "matches": 3073,
+          "positive_matches": 2270
+        },
+        {
+          "side": "away",
+          "code": "event164",
+          "mae": 0.9980475106,
+          "mae_positive": 1.2115384615,
+          "exact": 0.3338756915,
+          "nonzero_rate": 0.538887081,
+          "correlation": -0.0059943966,
+          "metric": "goals",
+          "matches": 3073,
+          "positive_matches": 2080
+        },
+        {
+          "side": "home",
+          "code": "event86",
+          "mae": 1.3224861699,
+          "mae_positive": 1.3726872247,
+          "exact": 0.2551252847,
+          "nonzero_rate": 0.6732834364,
+          "correlation": -0.04932825,
+          "metric": "goals",
+          "matches": 3073,
+          "positive_matches": 2270
         }
       ]
     },
     "shots": {
       "discovery": [
         {
+          "side": "away",
           "code": "event129",
           "mae": 5.1162190083,
           "mae_positive": 5.1126614987,
@@ -178,23 +323,11 @@
           "nonzero_rate": 1.0,
           "correlation": -0.0726048639,
           "metric": "shots",
-          "side": "away",
           "matches": 1936,
           "positive_matches": 1935
         },
         {
-          "code": "event167",
-          "mae": 5.6466942149,
-          "mae_positive": 5.6377260982,
-          "exact": 0.0501033058,
-          "nonzero_rate": 1.0,
-          "correlation": -0.0237852373,
-          "metric": "shots",
           "side": "away",
-          "matches": 1936,
-          "positive_matches": 1935
-        },
-        {
           "code": "event1",
           "mae": 5.4870867769,
           "mae_positive": 5.4899224806,
@@ -202,25 +335,61 @@
           "nonzero_rate": 0.9850206612,
           "correlation": 0.5060400382,
           "metric": "shots",
-          "side": "away",
           "matches": 1936,
           "positive_matches": 1935
+        },
+        {
+          "side": "away",
+          "code": "event167",
+          "mae": 5.6466942149,
+          "mae_positive": 5.6377260982,
+          "exact": 0.0501033058,
+          "nonzero_rate": 1.0,
+          "correlation": -0.0237852373,
+          "metric": "shots",
+          "matches": 1936,
+          "positive_matches": 1935
+        },
+        {
+          "side": "home",
+          "code": "event77",
+          "mae": 5.6425619835,
+          "mae_positive": 5.6425619835,
+          "exact": 0.055268595,
+          "nonzero_rate": 1.0,
+          "correlation": -0.1309460865,
+          "metric": "shots",
+          "matches": 1936,
+          "positive_matches": 1936
+        },
+        {
+          "side": "home",
+          "code": "event72",
+          "mae": 5.7753099174,
+          "mae_positive": 5.7753099174,
+          "exact": 0.0542355372,
+          "nonzero_rate": 1.0,
+          "correlation": -0.1199180761,
+          "metric": "shots",
+          "matches": 1936,
+          "positive_matches": 1936
+        },
+        {
+          "side": "home",
+          "code": "event57",
+          "mae": 6.0940082645,
+          "mae_positive": 6.0940082645,
+          "exact": 0.0501033058,
+          "nonzero_rate": 1.0,
+          "correlation": -0.1189172221,
+          "metric": "shots",
+          "matches": 1936,
+          "positive_matches": 1936
         }
       ],
       "confirmation": [
         {
-          "code": "event1",
-          "mae": 5.3546566322,
-          "mae_positive": 5.345754717,
-          "exact": 0.0446848542,
-          "nonzero_rate": 0.9858889934,
-          "correlation": 0.5072975308,
-          "metric": "shots",
           "side": "away",
-          "matches": 2126,
-          "positive_matches": 2120
-        },
-        {
           "code": "event129",
           "mae": 5.3377234243,
           "mae_positive": 5.3056603774,
@@ -228,11 +397,23 @@
           "nonzero_rate": 1.0,
           "correlation": -0.0825516308,
           "metric": "shots",
-          "side": "away",
           "matches": 2126,
           "positive_matches": 2120
         },
         {
+          "side": "away",
+          "code": "event1",
+          "mae": 5.3546566322,
+          "mae_positive": 5.345754717,
+          "exact": 0.0446848542,
+          "nonzero_rate": 0.9858889934,
+          "correlation": 0.5072975308,
+          "metric": "shots",
+          "matches": 2126,
+          "positive_matches": 2120
+        },
+        {
+          "side": "away",
           "code": "event167",
           "mae": 5.7624647225,
           "mae_positive": 5.7325471698,
@@ -240,27 +421,51 @@
           "nonzero_rate": 1.0,
           "correlation": -0.0057223422,
           "metric": "shots",
-          "side": "away",
           "matches": 2126,
           "positive_matches": 2120
+        },
+        {
+          "side": "home",
+          "code": "event77",
+          "mae": 5.6020696143,
+          "mae_positive": 5.5900094251,
+          "exact": 0.0592662277,
+          "nonzero_rate": 0.9995296331,
+          "correlation": -0.1311933762,
+          "metric": "shots",
+          "matches": 2126,
+          "positive_matches": 2122
+        },
+        {
+          "side": "home",
+          "code": "event72",
+          "mae": 5.8852304798,
+          "mae_positive": 5.8605089538,
+          "exact": 0.0550329257,
+          "nonzero_rate": 1.0,
+          "correlation": -0.0928858034,
+          "metric": "shots",
+          "matches": 2126,
+          "positive_matches": 2122
+        },
+        {
+          "side": "home",
+          "code": "event57",
+          "mae": 6.268579492,
+          "mae_positive": 6.2431668238,
+          "exact": 0.0531514581,
+          "nonzero_rate": 1.0,
+          "correlation": -0.0887492271,
+          "metric": "shots",
+          "matches": 2126,
+          "positive_matches": 2122
         }
       ]
     },
     "shots_on_target": {
       "discovery": [
         {
-          "code": "event123",
-          "mae": 1.5893595041,
-          "mae_positive": 1.6067121133,
-          "exact": 0.2226239669,
-          "nonzero_rate": 0.9498966942,
-          "correlation": 0.7074871882,
-          "metric": "shots_on_target",
-          "side": "home",
-          "matches": 1936,
-          "positive_matches": 1907
-        },
-        {
+          "side": "away",
           "code": "event70",
           "mae": 1.3202479339,
           "mae_positive": 1.3542673108,
@@ -268,11 +473,23 @@
           "nonzero_rate": 0.9251033058,
           "correlation": 0.7163667703,
           "metric": "shots_on_target",
-          "side": "away",
           "matches": 1936,
           "positive_matches": 1863
         },
         {
+          "side": "home",
+          "code": "event123",
+          "mae": 1.5893595041,
+          "mae_positive": 1.6067121133,
+          "exact": 0.2226239669,
+          "nonzero_rate": 0.9498966942,
+          "correlation": 0.7074871882,
+          "metric": "shots_on_target",
+          "matches": 1936,
+          "positive_matches": 1907
+        },
+        {
+          "side": "away",
           "code": "event64",
           "mae": 2.2768595041,
           "mae_positive": 2.2469135802,
@@ -280,37 +497,49 @@
           "nonzero_rate": 0.9664256198,
           "correlation": 0.3162834886,
           "metric": "shots_on_target",
-          "side": "away",
           "matches": 1936,
           "positive_matches": 1863
+        },
+        {
+          "side": "away",
+          "code": "event13",
+          "mae": 2.3254132231,
+          "mae_positive": 2.2748255502,
+          "exact": 0.1399793388,
+          "nonzero_rate": 0.9643595041,
+          "correlation": 0.1814325256,
+          "metric": "shots_on_target",
+          "matches": 1936,
+          "positive_matches": 1863
+        },
+        {
+          "side": "home",
+          "code": "event114",
+          "mae": 2.5123966942,
+          "mae_positive": 2.4918720503,
+          "exact": 0.1270661157,
+          "nonzero_rate": 0.9819214876,
+          "correlation": 0.2968984862,
+          "metric": "shots_on_target",
+          "matches": 1936,
+          "positive_matches": 1907
+        },
+        {
+          "side": "home",
+          "code": "event27",
+          "mae": 2.5273760331,
+          "mae_positive": 2.4971158888,
+          "exact": 0.1358471074,
+          "nonzero_rate": 0.9850206612,
+          "correlation": 0.1892810267,
+          "metric": "shots_on_target",
+          "matches": 1936,
+          "positive_matches": 1907
         }
       ],
       "confirmation": [
         {
-          "code": "event123",
-          "mae": 1.5992876224,
-          "mae_positive": 1.6125343092,
-          "exact": 0.2048085485,
-          "nonzero_rate": 0.9439002671,
-          "correlation": 0.712452271,
-          "metric": "shots_on_target",
-          "side": "home",
-          "matches": 2246,
-          "positive_matches": 2186
-        },
-        {
-          "code": "event64",
-          "mae": 2.3628673197,
-          "mae_positive": 2.3235431235,
-          "exact": 0.1193232413,
-          "nonzero_rate": 0.9652715939,
-          "correlation": 0.3167451347,
-          "metric": "shots_on_target",
           "side": "away",
-          "matches": 2246,
-          "positive_matches": 2145
-        },
-        {
           "code": "event70",
           "mae": 1.3343722173,
           "mae_positive": 1.3603729604,
@@ -318,9 +547,68 @@
           "nonzero_rate": 0.9127337489,
           "correlation": 0.7548998563,
           "metric": "shots_on_target",
-          "side": "away",
           "matches": 2246,
           "positive_matches": 2145
+        },
+        {
+          "side": "home",
+          "code": "event123",
+          "mae": 1.5992876224,
+          "mae_positive": 1.6125343092,
+          "exact": 0.2048085485,
+          "nonzero_rate": 0.9439002671,
+          "correlation": 0.712452271,
+          "metric": "shots_on_target",
+          "matches": 2246,
+          "positive_matches": 2186
+        },
+        {
+          "side": "away",
+          "code": "event64",
+          "mae": 2.3628673197,
+          "mae_positive": 2.3235431235,
+          "exact": 0.1193232413,
+          "nonzero_rate": 0.9652715939,
+          "correlation": 0.3167451347,
+          "metric": "shots_on_target",
+          "matches": 2246,
+          "positive_matches": 2145
+        },
+        {
+          "side": "away",
+          "code": "event13",
+          "mae": 2.2444345503,
+          "mae_positive": 2.1967365967,
+          "exact": 0.1469278718,
+          "nonzero_rate": 0.9701691897,
+          "correlation": 0.2157110823,
+          "metric": "shots_on_target",
+          "matches": 2246,
+          "positive_matches": 2145
+        },
+        {
+          "side": "home",
+          "code": "event114",
+          "mae": 2.5458593054,
+          "mae_positive": 2.5288197621,
+          "exact": 0.1237756011,
+          "nonzero_rate": 0.9759572573,
+          "correlation": 0.3022779056,
+          "metric": "shots_on_target",
+          "matches": 2246,
+          "positive_matches": 2186
+        },
+        {
+          "side": "home",
+          "code": "event27",
+          "mae": 2.4835262689,
+          "mae_positive": 2.4423604758,
+          "exact": 0.1170970614,
+          "nonzero_rate": 0.9804096171,
+          "correlation": 0.1923957792,
+          "metric": "shots_on_target",
+          "matches": 2246,
+          "positive_matches": 2186
         }
       ]
     }
@@ -342,7 +630,7 @@
           "both_have_5_observations": 7811
         }
       },
-      "seconds": 0.778,
+      "seconds": 0.76,
       "metrics": {
         "home_goals": {
           "matches": 11699,
@@ -392,7 +680,7 @@
           "both_have_5_observations": 7811
         }
       },
-      "seconds": 1.17,
+      "seconds": 1.131,
       "metrics": {
         "home_goals": {
           "matches": 11699,
@@ -442,7 +730,7 @@
           "both_have_5_observations": 7547
         }
       },
-      "seconds": 1.176,
+      "seconds": 1.144,
       "metrics": {
         "home_goals": {
           "matches": 11194,
@@ -492,7 +780,7 @@
           "both_have_5_observations": 7547
         }
       },
-      "seconds": 1.742,
+      "seconds": 1.79,
       "metrics": {
         "home_goals": {
           "matches": 11194,
@@ -527,7 +815,7 @@
       }
     }
   ],
-  "discovery_seconds": 8.77,
+  "discovery_seconds": 9.183,
   "clock_checks": {
     "feed1_goal": {
       "codes_by_side": {
@@ -564,6 +852,6 @@
       "retained_matches": 78183
     }
   },
-  "clock_checked_scan_seconds": 18.938,
-  "feed_feature_seconds": 3.793
+  "clock_checked_scan_seconds": 18.474,
+  "feed_feature_seconds": 3.676
 }

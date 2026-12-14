@@ -52,8 +52,8 @@ def team_form_features(
     """Compute one feature row per fixture from results available at kickoff."""
     if not fixtures["match_id"].is_unique:
         raise ValueError("Fixtures contain duplicate match IDs")
-    if result_delay < pd.Timedelta(0) or not np.isfinite(prior_weight) or prior_weight <= 0:
-        raise ValueError("Expected a nonnegative delay and a finite positive prior weight")
+    if not np.isfinite(prior_weight) or prior_weight <= 0:
+        raise ValueError("Expected a finite positive prior weight")
 
     teams = available_history(history, result_delay)
     teams = teams.loc[teams[STATS].notna().any(axis=1)].copy()

@@ -51,6 +51,8 @@ def main() -> None:
         coverage_window = coverage.loc[fixture_ids]
         for label, inputs in (
             ("form", form),
+            ("form_shots_only", form.join(shots.filter(like="_shots_"))),
+            ("form_sot_only", form.join(shots.filter(like="_sot_"))),
             ("form_shots", pd.concat([form, shots], axis=1)),
             ("form_xg", pd.concat([form, xg], axis=1)),
             ("form_shots_xg", pd.concat([form, extra], axis=1)),
@@ -59,7 +61,7 @@ def main() -> None:
             models = fit_form_models(inputs.loc[ids], targets, window.start)
             predictions = predict_form(models, inputs.loc[fixture_ids])
             by_coverage = {}
-            for stat in ("shots", "xg"):
+            for stat in coverage_window:
                 rich = coverage_window[stat].ge(5)
                 for group, mask in (("rich", rich), ("sparse", ~rich)):
                     group_ids = rich.index[mask]
