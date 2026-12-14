@@ -16,9 +16,11 @@ PRIOR_WEIGHT = 5.0
 STATS = list(TEAM_STATS)
 
 
-def rolling_snapshots(history: pd.DataFrame, keys: list[str]) -> pd.DataFrame:
+def rolling_snapshots(
+    history: pd.DataFrame, keys: list[str], stats: tuple[str, ...] = TEAM_STATS,
+) -> pd.DataFrame:
     snapshots = history[["available_at", *keys]].copy()
-    grouped = history.groupby(keys, sort=False, observed=True)[STATS]
+    grouped = history.groupby(keys, sort=False, observed=True)[list(stats)]
     for size in FORM_WINDOWS:
         rolling = grouped.rolling(size, min_periods=1)
         means = rolling.mean().droplevel(list(range(len(keys)))).reindex(history.index)

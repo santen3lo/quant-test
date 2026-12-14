@@ -20,6 +20,8 @@ def historical_directory(data_dir: Path) -> Path:
 
 
 def read_matches(path: Path) -> pd.DataFrame:
+    """Читаем parquet по указанному пути, проверяем уникальность id, проверяем,
+        что есть все колнки, преобразуем формат времени и возврашаем pd с матчами"""
     matches = pd.read_parquet(path)
     missing = set(MATCH_COLUMNS) - set(matches.columns)
     if missing:
@@ -35,7 +37,7 @@ def read_matches(path: Path) -> pd.DataFrame:
 
 
 def validate_historical_matches(core: pd.DataFrame, history: pd.DataFrame) -> None:
-    """Check that the archived target table is a consistent subset of the history."""
+    """Проверяем, что целевая таблица является подмножеством таблицы с историей матчей"""
     if not core["match_id"].is_unique or not history["match_id"].is_unique:
         raise ValueError("Historical match IDs must be unique")
     core_by_id = core.set_index("match_id")
@@ -55,6 +57,7 @@ def validate_historical_matches(core: pd.DataFrame, history: pd.DataFrame) -> No
 def write_predictions(
     path: Path, fixtures: pd.DataFrame, predictions: pd.DataFrame
 ) -> None:
+    """Проверяем что прогнозы соответствуют формату"""
     match_ids = pd.Index(fixtures["match_id"], name="match_id")
     if (
         not match_ids.is_unique
