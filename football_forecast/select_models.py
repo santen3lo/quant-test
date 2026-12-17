@@ -7,9 +7,8 @@ from time import perf_counter
 import numpy as np
 import pandas as pd
 
-from .compare_statistics import metrics
 from .data import PREDICTION_COLUMNS, TARGET_COLUMNS, historical_directory, read_matches
-from .evaluation import relative_metric_changes
+from .evaluation import metrics, relative_metric_changes
 from .features import previous_match_features
 from .form_model import fit_form_models, predict_form
 from .match_statistics import SHOT_STATS, XG_STATS, historical_stat_features

@@ -1,0 +1,26 @@
+{
+  "family": "improved",
+  "selected_on": ["spring_2025", "summer_2025", "autumn_2025"],
+  "result_delay_hours": 24,
+  "goals": {
+    "poisson_core": "venue_sot",
+    "fallback": "venue",
+    "shots_min_observed_matches_per_side": 5,
+    "shots_lookback_matches": 15,
+    "shots_require_explicit_no_extra_time": true
+  },
+  "corners": {
+    "poisson_core": "venue",
+    "catboost_open": "form",
+    "catboost_weight": 0.5
+  },
+  "decisions": {
+    "smoothed15": "Reject: higher pooled MAE of the sum for both goals and corners.",
+    "venue_goals": "Use as the fallback for the gated goal model.",
+    "sot": "Use together with venue form: the combination improves all four pooled individual goal metrics and reduces total-goals MAE in three windows.",
+    "venue_sot": "Accept: narrower pooled interval and better calibration in the highest decile than strength_blend. Goal MAE is only 0.00036 higher on the pooled development data.",
+    "venue_corners": "Accept for the Poisson component: lower total MAE in all windows and all pooled individual corner metrics. Keep CatBoost and its weight.",
+    "strength": "Research only: higher total-goals MAE in all windows on its own.",
+    "strength_blend": "Research only: promising mean error, but wider uncertainty, worse largest-decile calibration and mixed results for cups."
+  }
+}

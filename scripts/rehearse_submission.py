@@ -78,9 +78,11 @@ def partition_feeds(source, destination, history_ids, spring_ids):
 
 
 def run_notebook(directory):
+    source = directory / "take_home.ipynb"
+    source_hash = hashlib.sha256(source.read_bytes()).hexdigest()
     command = [
         str(Path(sys.executable).parent / "jupyter-execute"),
-        "take_home.ipynb", "--timeout=3600", "--output=take_home.executed",
+        source.name, "--timeout=3600", "--output=take_home.executed.ipynb",
     ]
     started = time.perf_counter()
     peak = 0
@@ -106,7 +108,13 @@ def run_notebook(directory):
             time.sleep(0.1)
     if process.returncode:
         raise RuntimeError((directory / "notebook.log").read_text())
-    return {"seconds": round(time.perf_counter() - started, 2), "peak_tree_rss_mib": round(peak / 2**20, 1)}
+    assert (directory / "take_home.executed.ipynb").is_file()
+    assert hashlib.sha256(source.read_bytes()).hexdigest() == source_hash
+    return {
+        "seconds": round(time.perf_counter() - started, 2),
+        "peak_tree_rss_mib": round(peak / 2**20, 1),
+        "notebook_source_sha256": source_hash,
+    }
 
 
 def checked_output(directory, expected_ids):
@@ -211,6 +219,7 @@ def rehearse(work, source, submission=ROOT, *, repeat=False):
             name: hashlib.sha256((work / name / OUTPUT).read_bytes()).hexdigest()
             for name in ("full", "repeat")
         }
+        assert report["parquet_sha256"]["full"] == report["parquet_sha256"]["repeat"]
         return report
     prefix_output = checked_output(work / "prefix", prefix["core_matches"]["match_id"])
     common = full.loc[prefix_output.index]

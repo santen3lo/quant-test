@@ -1,7 +1,31 @@
+import json
+
+import numpy as np
 import pandas as pd
 from sklearn.metrics import mean_absolute_error, mean_poisson_deviance
 
 from .data import PREDICTION_COLUMNS, TARGET_COLUMNS, aligned_predictions
+
+
+def metrics(fixtures: pd.DataFrame, predictions: pd.DataFrame) -> dict:
+    return json.loads(score_predictions(fixtures, predictions).to_json(orient="index", double_precision=12))
+
+
+def calibration_deciles(fixtures: pd.DataFrame, prediction: pd.DataFrame) -> dict:
+    observed = fixtures.set_index("match_id")[list(TARGET_COLUMNS)]
+    observed.columns = PREDICTION_COLUMNS
+    report = {}
+    for output in prediction:
+        rows = pd.DataFrame({"actual": observed[output], "expected": prediction[output]}).dropna()
+        if rows.empty:
+            report[output] = []
+            continue
+        rows = rows.sort_values("expected", kind="stable")
+        rows["decile"] = np.arange(len(rows)) * 10 // len(rows) + 1
+        report[output] = rows.groupby("decile").agg(
+            matches=("actual", "size"), actual=("actual", "mean"), expected=("expected", "mean"),
+        ).reset_index().to_dict("records")
+    return report
 
 
 def score_predictions(fixtures: pd.DataFrame, predictions: pd.DataFrame) -> pd.DataFrame:

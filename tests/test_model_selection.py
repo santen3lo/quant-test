@@ -20,9 +20,9 @@ class ModelSelectionTests(unittest.TestCase):
         cutoff = fixtures["kickoff_utc"].iloc[0]
 
         def features(requests, *_args, **_kwargs):
-            return pd.DataFrame(index=pd.Index(requests["match_id"]))
+            return pd.DataFrame({"form": 0.0}, index=pd.Index(requests["match_id"]))
 
-        def fit(inputs, _matches, _cutoff, family, target_columns=TARGET_COLUMNS):
+        def fit(inputs, _matches, _cutoff, family="poisson", target_columns=TARGET_COLUMNS, **_kwargs):
             expected_ids = [20] if family == "poisson" else [20, 21]
             self.assertEqual(inputs.index.tolist(), expected_ids)
             self.assertEqual(target_columns, TARGET_COLUMNS if family == "poisson" else TARGET_COLUMNS[2:])
@@ -39,7 +39,7 @@ class ModelSelectionTests(unittest.TestCase):
             patch("football_forecast.pipeline.predict_form", side_effect=predict),
         ):
             prediction, _ = forecast_matches(
-                history, fixtures, fixtures, cutoff, core_ids=pd.Index([20])
+                history, fixtures, fixtures, cutoff, family="selected", core_ids=pd.Index([20])
             )
         self.assertEqual(prediction.loc[22].tolist(), [1.0, 2.0, 5.0, 6.0])
 

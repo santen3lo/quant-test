@@ -8,6 +8,7 @@ TEAM_STATS = ("goals_for", "goals_against", "corners_for", "corners_against")
 def outcome_availability(
     matches: pd.DataFrame, result_delay: pd.Timedelta = RESULT_DELAY
 ) -> pd.Series:
+    """Возвращаем колнку, когда закончится задержка, для каждого матча"""
     if pd.isna(result_delay) or result_delay < pd.Timedelta(0):
         raise ValueError("Result delay must be nonnegative and defined")
     return matches["kickoff_utc"] + result_delay
@@ -33,6 +34,8 @@ def team_rows(matches: pd.DataFrame) -> pd.DataFrame:
 
 
 def available_history(history: pd.DataFrame, result_delay: pd.Timedelta) -> pd.DataFrame:
+    """Проверяем уникальность match_id, преобразуем записи в 2 строки с помощью
+        team_rows(), сортируем"""
     if not history["match_id"].is_unique:
         raise ValueError("History contains duplicate match IDs")
     teams = team_rows(history)
@@ -44,6 +47,7 @@ def lookup_history(
     requests: pd.DataFrame, snapshots: pd.DataFrame,
     keys: str | list[str], time: str = "kickoff_utc",
 ) -> pd.DataFrame:
+    """Соединение таблиц по времени"""
     return pd.merge_asof(
         requests.sort_values(time, kind="stable"), snapshots,
         left_on=time, right_on="available_at", by=keys,

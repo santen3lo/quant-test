@@ -11,7 +11,7 @@ from sklearn.pipeline import Pipeline, make_pipeline
 from sklearn.preprocessing import StandardScaler
 
 from .data import PREDICTION_COLUMNS, TARGET_COLUMNS
-from .features import outcome_availability
+from .features import RESULT_DELAY, outcome_availability
 
 if TYPE_CHECKING:
     from catboost import CatBoostRegressor
@@ -50,12 +50,13 @@ def fit_form_models(
     *,
     family: str = "poisson",
     target_columns: tuple[str, ...] = TARGET_COLUMNS,
+    result_delay: pd.Timedelta = RESULT_DELAY,
 ) -> dict[str, TargetModel]:
     """Fit on available labels, selecting CatBoost iterations inside the training window."""
     if family not in {"poisson", "catboost"}:
         raise ValueError(f"Unknown form model family: {family}")
     matches = matches.loc[features.index]
-    available_at = outcome_availability(matches)
+    available_at = outcome_availability(matches, result_delay)
     eligible = available_at < cutoff
     inner_cutoff = cutoff - pd.Timedelta(days=INNER_VALIDATION_DAYS)
     inner_train = available_at < inner_cutoff

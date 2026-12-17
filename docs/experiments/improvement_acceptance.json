@@ -1,0 +1,219 @@
+{
+  "release": "dist/quant-test-submission-improved.zip",
+  "release_sha256": "f5b971dc1581c1357eec6720236c30d77a28252cda9787075bd62a231cd8dc91",
+  "release_entries": [
+    "take_home.ipynb",
+    "requirements.txt",
+    "REPORT_RU.md",
+    "football_forecast/__init__.py",
+    "football_forecast/data.py",
+    "football_forecast/evaluation.py",
+    "football_forecast/features.py",
+    "football_forecast/form_model.py",
+    "football_forecast/model.py",
+    "football_forecast/pipeline.py",
+    "football_forecast/team_form.py",
+    "football_forecast/validation.py",
+    "football_forecast/evaluate_holdout.py",
+    "football_forecast/form_variants.py",
+    "football_forecast/improvements.py",
+    "football_forecast/match_statistics.py",
+    "football_forecast/select_models.py",
+    "football_forecast/team_strength.py"
+  ],
+  "original_sha256": "9968fe1b364ffc8ece6a727d45cfad29c51e1a55a8f48cdabe488e3c2562c28d",
+  "pip_check": "passed",
+  "clean_install": "pip --no-index from cached macOS wheels",
+  "linux": "unavailable: no running Linux Docker backend",
+  "unit_tests_passed": 23,
+  "all_development_metrics_and_prediction_parquet_reproduced_from_zip": true,
+  "production_vs_research_summer": {
+    "matches": 6196,
+    "max_absolute_difference": 0.0
+  },
+  "rehearsal": {
+    "python": "3.14.0",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "logical_cpu": 12,
+    "physical_cpu": 12,
+    "physical_ram_gib": 24.0,
+    "thread_env": {
+      "OMP_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2",
+      "VECLIB_MAXIMUM_THREADS": "2"
+    },
+    "runs": {
+      "full": {
+        "seconds": 87.87,
+        "peak_tree_rss_mib": 2747.9,
+        "notebook_source_sha256": "cf45f89efc28e72cfaa9466059b0b506a6016982c433ca938e1c4f02fbf34131",
+        "rows": 8248
+      },
+      "prefix": {
+        "seconds": 79.87,
+        "peak_tree_rss_mib": 3032.0,
+        "notebook_source_sha256": "cf45f89efc28e72cfaa9466059b0b506a6016982c433ca938e1c4f02fbf34131",
+        "rows": 4569
+      },
+      "history_only": {
+        "seconds": 38.24,
+        "peak_tree_rss_mib": 2421.2,
+        "notebook_source_sha256": "cf45f89efc28e72cfaa9466059b0b506a6016982c433ca938e1c4f02fbf34131"
+      }
+    },
+    "feed_preparation": {
+      "partitions": {
+        "feed1_events.parquet": {
+          "data": 205116346,
+          "data/spring": 28203662
+        },
+        "feed2_events.parquet": {
+          "data": 60454969,
+          "data/spring": 21329045
+        },
+        "feed3_events.parquet": {
+          "data": 7774898,
+          "data/spring": 5540203
+        }
+      },
+      "seconds": 96.41
+    },
+    "prefix_max_abs_difference": 2.6645352591003757e-15,
+    "unseen_match_id": 304331,
+    "side_checks": [
+      {
+        "match_id": 276837,
+        "kickoff_utc": "2026-03-01T01:00:00+00:00",
+        "home": {
+          "team_id": 7959,
+          "recent_match_ids": [
+            260859,
+            262695,
+            264700,
+            269054,
+            275122
+          ],
+          "goals_for_mean_5": 1.6,
+          "predictions": {
+            "home_goals": 1.541960487530994,
+            "home_corners": 4.782032266361805
+          }
+        },
+        "away": {
+          "team_id": 1200,
+          "recent_match_ids": [
+            261095,
+            262682,
+            266920,
+            269014,
+            275122
+          ],
+          "goals_for_mean_5": 1.8,
+          "predictions": {
+            "away_goals": 1.1593420400046586,
+            "away_corners": 4.334653535700684
+          }
+        }
+      },
+      {
+        "match_id": 290971,
+        "kickoff_utc": "2026-04-25T11:30:00+00:00",
+        "home": {
+          "team_id": 1444,
+          "recent_match_ids": [
+            276338,
+            278681,
+            280821,
+            281884,
+            288425
+          ],
+          "goals_for_mean_5": 1.6,
+          "predictions": {
+            "home_goals": 1.5387434625787404,
+            "home_corners": 4.453895926421432
+          }
+        },
+        "away": {
+          "team_id": 1163,
+          "recent_match_ids": [
+            273955,
+            275422,
+            280820,
+            281880,
+            287397
+          ],
+          "goals_for_mean_5": 1.6,
+          "predictions": {
+            "away_goals": 2.3269674937812215,
+            "away_corners": 5.444016023786995
+          }
+        }
+      },
+      {
+        "match_id": 304330,
+        "kickoff_utc": "2026-05-29T23:30:00+00:00",
+        "home": {
+          "team_id": 1860,
+          "recent_match_ids": [
+            297467,
+            298863,
+            299908,
+            300413,
+            302647
+          ],
+          "goals_for_mean_5": 0.6,
+          "predictions": {
+            "home_goals": 0.9768506423532176,
+            "home_corners": 4.420468925702604
+          }
+        },
+        "away": {
+          "team_id": 7590,
+          "recent_match_ids": [
+            294203,
+            296104,
+            299601,
+            300169,
+            302854
+          ],
+          "goals_for_mean_5": 1.2,
+          "predictions": {
+            "away_goals": 1.050520544401861,
+            "away_corners": 3.9102231731667656
+          }
+        }
+      }
+    ]
+  },
+  "repeat": {
+    "python": "3.14.0",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "logical_cpu": 12,
+    "physical_cpu": 12,
+    "physical_ram_gib": 24.0,
+    "thread_env": {
+      "OMP_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2",
+      "VECLIB_MAXIMUM_THREADS": "2"
+    },
+    "runs": {
+      "full": {
+        "seconds": 90.54,
+        "peak_tree_rss_mib": 2723.1,
+        "notebook_source_sha256": "cf45f89efc28e72cfaa9466059b0b506a6016982c433ca938e1c4f02fbf34131",
+        "rows": 8248
+      },
+      "repeat": {
+        "seconds": 87.58,
+        "peak_tree_rss_mib": 2680.6,
+        "notebook_source_sha256": "cf45f89efc28e72cfaa9466059b0b506a6016982c433ca938e1c4f02fbf34131",
+        "rows": 8248
+      }
+    },
+    "exact_forecast_match": true,
+    "parquet_sha256": {
+      "full": "c816f96e9a5cc2c88295652d61567264c3dbd74bac90c8fb0a0021d2783f5dfd",
+      "repeat": "c816f96e9a5cc2c88295652d61567264c3dbd74bac90c8fb0a0021d2783f5dfd"
+    }
+  }
+}

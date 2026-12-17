@@ -1,5 +1,6 @@
 """Measure incremental match statistics on the two development windows."""
 
+import argparse
 import json
 from pathlib import Path
 from time import perf_counter
@@ -7,19 +8,21 @@ from time import perf_counter
 import pandas as pd
 
 from .data import historical_directory, read_matches, validate_historical_matches
-from .evaluation import score_predictions
+from .evaluation import metrics
 from .form_model import fit_form_models, predict_form
 from .match_statistics import SHOT_STATS, XG_STATS, historical_stat_features
 from .team_form import team_form_features
 from .validation import WINDOWS, training_ids, validation_fixtures
 
 
-def metrics(fixtures: pd.DataFrame, predictions: pd.DataFrame) -> dict:
-    scores = score_predictions(fixtures, predictions)
-    return json.loads(scores.to_json(orient="index", double_precision=12))
-
-
 def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--improvements", action="store_true", help="Run the three-window improvement plan")
+    if parser.parse_args().improvements:
+        from .improvements import main as compare_improvements
+
+        compare_improvements([])
+        return
     directory = historical_directory(Path("data"))
     core = read_matches(directory / "core_matches.parquet")
     history = read_matches(directory / "open_matches.parquet")
